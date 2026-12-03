@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="عداد تسبيح">
+  <rect width="600" height="600" fill="#F6F1E6"/>
+  <g fill="#0E3B2E">
+    <circle cx="300" cy="140" r="16"/><circle cx="360" cy="152" r="16"/><circle cx="410" cy="186" r="16"/>
+    <circle cx="442" cy="236" r="16"/><circle cx="452" cy="296" r="16"/><circle cx="438" cy="352" r="16"/>
+    <circle cx="404" cy="402" r="16"/><circle cx="352" cy="436" r="16"/><circle cx="292" cy="448" r="16"/>
+    <circle cx="234" cy="436" r="16"/><circle cx="184" cy="402" r="16"/><circle cx="150" cy="352" r="16"/>
+    <circle cx="136" cy="296" r="16"/><circle cx="146" cy="236" r="16"/><circle cx="178" cy="186" r="16"/>
+    <circle cx="228" cy="152" r="16"/>
+  </g>
+  <circle cx="300" cy="296" r="96" fill="#F7F2E8" stroke="#C6A15B" stroke-width="8"/>
+  <text x="300" y="322" font-family="Georgia,serif" font-size="74" fill="#0E3B2E" text-anchor="middle">٣٣</text>
+  <rect x="268" y="176" width="64" height="22" rx="11" fill="#C6A15B"/>
+</svg>
