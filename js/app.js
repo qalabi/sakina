@@ -33,7 +33,7 @@ function cardHTML(p){
       <div class="price">${money(p.price)}</div>
       <div class="meta">${p.short}</div>
       <div class="meta">التسليم ${p.delivery} · الشحن مشمول</div>
-      <button class="add" data-add="${p.slug}">أضف إلى السلة</button>
+      <a class="add" href="index.html#contact" style="text-align:center;display:block">استفسر عن المنتج</a>
     </div>
   </article>`;
 }
@@ -57,7 +57,7 @@ function renderProduct(){
       <p>${p.desc}</p>
       <ul>${p.specs.map(s=>`<li>${s}</li>`).join("")}</ul>
       <div class="meta" style="margin:14px 0">${p.rating} من ٥ · ${p.sold} عملية شراء على صفحة المورّد</div>
-      <button class="btn green" data-add="${p.slug}" style="width:100%;max-width:320px">أضف إلى السلة</button>
+      <a class="btn green" href="index.html#contact" style="width:100%;max-width:320px;display:inline-block;text-align:center">استفسر عن المنتج</a>
       <p class="meta" style="margin-top:14px">يُشحن المنتج من مورّد خارجي مباشرة إلى عنوانك. مدة التسليم تقديرية وتعتمد على الوجهة والتخليص الجمركي.</p>
     </div>`;
 }
