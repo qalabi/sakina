@@ -1,7 +1,4 @@
-const PAYPAL = "qalabi795";
-const W3F_KEY = "5540ae43-bff3-4137-b36d-840a585f30c6"; // same Web3Forms key the qalabi forms use — orders land in the owner inbox
-const W3F_URL = "https://api.web3forms.com/submit";
-const CART_KEY = "sakina_cart_v1";
+
 
 const money = n => "$" + Number(n).toFixed(2);
 const bySlug = s => PRODUCTS.find(p => p.slug === s);
@@ -149,9 +146,4 @@ function renderThanks(){
   });
 }
 
-document.addEventListener("DOMContentLoaded", ()=>{
-  renderGrid(); renderProduct(); renderCheckout(); renderThanks(); paintCartCount();
-  bindCartActions();
-  const f = document.getElementById("order-form");
-  if(f) f.addEventListener("submit", submitOrder);
-});
+document.addEventListener("DOMContentLoaded", ()=>{ renderGrid(); renderProduct(); });
