@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إتمام الطلب — سكينة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">سكي<span>نة</span></a>
+    <nav class="main"><a href="index.html#products">المنتجات</a><a href="policy.html">الشحن والاسترجاع</a></nav>
+    <a class="cart-btn" href="checkout.html">السلة (<b data-cart-count>0</b>)</a>
+  </div>
+</header>
+<div class="wrap" id="checkout-wrap" style="padding:34px 20px 60px">
+  <h1 style="margin:0 0 6px">إتمام الطلب</h1>
+  <p style="color:var(--muted);margin:0 0 26px">خطوتين: تأكد الطلب، وبعدها تدفع عبر PayPal بالمبلغ الظاهر.</p>
+  <div style="display:grid;grid-template-columns:1.15fr .85fr;gap:30px" class="co-grid">
+    <div>
+      <div id="lines"></div>
+      <form class="checkout" id="order-form">
+        <div class="two">
+          <div class="field"><label>الاسم بالكامل</label><input name="name" required placeholder="الاسم كما يُكتب على الشحنة"></div>
+          <div class="field"><label>رقم الجوال</label><input name="phone" required placeholder="+20 1X XXX XXXX"></div>
+        </div>
+        <div class="two">
+          <div class="field"><label>الدولة</label>
+            <select name="country" required>
+              <option value="">اختر الدولة</option>
+              <option>مصر</option><option>السعودية</option><option>الإمارات</option><option>الكويت</option>
+              <option>قطر</option><option>البحرين</option><option>عُمان</option><option>الأردن</option>
+              <option>السودان</option><option>أخرى</option>
+            </select>
+          </div>
+          <div class="field"><label>المدينة</label><input name="city" required></div>
+        </div>
+        <div class="field"><label>العنوان بالتفصيل</label><textarea name="address" rows="3" required placeholder="الشارع، رقم المبنى، علامة مميزة"></textarea></div>
+        <div class="two">
+          <div class="field"><label>الرمز البريدي (اختياري)</label><input name="postal"></div>
+          <div class="field"><label>البريد الإلكتروني (اختياري)</label><input name="email" type="email"></div>
+        </div>
+        <div class="field"><label>ملاحظات (اختياري)</label><textarea name="notes" rows="2"></textarea></div>
+        <button class="btn green" type="submit" style="width:100%">تأكيد الطلب</button>
+        <p class="meta" style="font-size:13px;color:var(--muted)">بالضغط على تأكيد الطلب بيتم إنشاء رقم طلب، وبعدها بتدفع عبر PayPal. الشحن مشمول في السعر.</p>
+      </form>
+    </div>
+    <aside class="summary">
+      <h3 style="margin:0 0 10px">ملخص الطلب</h3>
+      <div class="row"><span>المنتجات</span><span>—</span></div>
+      <div class="row"><span>الشحن</span><span>مشمول</span></div>
+      <div class="row total"><span>الإجمالي</span><span id="total">$0.00</span></div>
+      <div class="pay-box">
+        <h3>الدفع</h3>
+        <p>الدفع عبر PayPal. بعد تأكيد الطلب هتظهر لك صفحة فيها زر PayPal بالمبلغ بالظبط، وبعد التحويل بتكتب رقم العملية.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+<footer class="site"><div class="wrap"><p class="legal">الأسعار بالدولار الأمريكي وتشمل الشحن. المنتجات تُشحن من مورّدين خارجيين إلى عنوان العميل مباشرة.</p></div></footer>
+<style>@media(max-width:820px){.co-grid{grid-template-columns:1fr !important}}</style>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
