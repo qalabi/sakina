@@ -1,5 +1,6 @@
 const PAYPAL = "AlamAlden795";
-const ORDERS_EMAIL = "dxm9611%2Borders@gmail.com";
+const W3F_KEY = "5540ae43-bff3-4137-b36d-840a585f30c6"; // same Web3Forms key the qalabi forms use — orders land in the owner inbox
+const W3F_URL = "https://api.web3forms.com/submit";
 const CART_KEY = "sakina_cart_v1";
 
 const money = n => "$" + Number(n).toFixed(2);
@@ -79,6 +80,8 @@ function renderCheckout(){
     </div>`;
   }).join("");
   document.getElementById("total").textContent = money(cartTotal());
+  const prodRow = document.querySelector(".summary .row span:last-child");
+  if(prodRow) prodRow.textContent = cartCount() + " قطعة";
 }
 
 function bindCartActions(){
@@ -116,11 +119,11 @@ async function submitOrder(e){
   const btn = f.querySelector("button[type=submit]");
   btn.disabled = true; btn.textContent = "جاري تأكيد الطلب...";
   try{
-    await fetch(`https://formsubmit.co/ajax/${ORDERS_EMAIL}`, {
+    await fetch(W3F_URL, {
       method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"},
-      body: JSON.stringify(payload)
+      body: JSON.stringify(Object.assign({access_key:W3F_KEY, from_name:"Sakina store", subject: payload._subject, replyto: data.email || ""}, payload))
     });
-  }catch(err){ /* الطلب لا يضيع: نكمل إلى صفحة الشكر ونعرض رقم الطلب */ }
+  }catch(err){ /* if the network blocks it, the order number still shows on the thanks page */ }
   setCart([]);
   location.href = `thanks.html?o=${encodeURIComponent(id)}&t=${encodeURIComponent(total)}`;
 }
@@ -138,9 +141,9 @@ function renderThanks(){
     ev.preventDefault();
     const tx = ev.target.querySelector("input[name=tx]").value.trim();
     if(!tx) return;
-    await fetch(`https://formsubmit.co/ajax/${ORDERS_EMAIL}`, {
+    await fetch(W3F_URL, {
       method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"},
-      body: JSON.stringify({_subject:`تأكيد دفع ${id}`, "رقم الطلب": id, "رقم عملية PayPal": tx, "المبلغ": total})
+      body: JSON.stringify({access_key:W3F_KEY, from_name:"Sakina store", subject:`Payment confirmation ${id}`, "رقم الطلب": id, "رقم عملية PayPal": tx, "المبلغ": total})
     }).catch(()=>{});
     ev.target.innerHTML = `<div class="note">وصلنا رقم العملية. هنتأكد من التحويل ونبدأ التنفيذ.</div>`;
   });
