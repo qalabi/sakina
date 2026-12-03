@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="مصباح بمكبر صوت">
+  <rect width="600" height="600" fill="#F6F1E6"/>
+  <circle cx="300" cy="300" r="190" fill="#FCEFC9"/>
+  <path d="M300 120 L430 300 H170 Z" fill="#155C46"/>
+  <path d="M300 120 L360 210 H240 Z" fill="#1E7358"/>
+  <rect x="286" y="300" width="28" height="120" rx="10" fill="#C6A15B"/>
+  <ellipse cx="300" cy="440" rx="110" ry="26" fill="#0E3B2E"/>
+  <circle cx="300" cy="345" r="34" fill="#0E3B2E"/>
+  <g fill="#C6A15B"><circle cx="288" cy="335" r="3.4"/><circle cx="300" cy="335" r="3.4"/><circle cx="312" cy="335" r="3.4"/><circle cx="288" cy="347" r="3.4"/><circle cx="300" cy="347" r="3.4"/><circle cx="312" cy="347" r="3.4"/></g>
+  <path d="M170 300 h260" stroke="#C6A15B" stroke-width="8" stroke-linecap="round"/>
+</svg>
