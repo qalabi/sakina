@@ -1,32 +1,90 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="sand" data-font="tajawal">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>صفحة منتج — نموذج تصميم</title>
+<meta name="description" content="صفحة منتج داخل نموذج تصميم متجر عربي: رسمة، وصف، مواصفات، وإضافة للسلة. نموذج عرض، بدون بيع أو دفع.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Cairo:wght@400;600;700&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 <header class="site">
   <div class="wrap bar">
     <a class="brand" href="index.html">سكي<span>نة</span></a>
-    <nav class="main"><a href="index.html#products">المنتجات</a><a href="index.html#contact">تواصل</a></nav>
-    <span class="cart-btn" style="cursor:default">نموذج تصميم</span>
+    <nav class="main"><a href="index.html#products">المنتجات</a><a href="index.html#picker-wrap">التصميم</a><a href="index.html#full">النموذج والنسخة الكاملة</a></nav>
+    <button class="cart-btn" id="cart-open" type="button">السلة <b data-cart-count>0</b></button>
   </div>
 </header>
-<div class="wrap">
+<div class="wrap" style="padding-top:28px">
+  <p style="color:var(--muted);font-size:14px;margin:0 0 10px"><a href="index.html#products">→ كل المنتجات</a></p>
   <div class="product" id="product"></div>
+  <div class="note" style="margin-top:22px"><b>النموذج ده للعرض</b>الصفحة مش للبيع: مفيش دفع، والطلب بيطلع رسالة واتساب بتتبعت منك. الأسعار توضيحية، والرسومات اتعملت للنموذج.</div>
 </div>
+
+<div class="cart-scrim" id="cart-scrim"></div>
+<aside class="cart-drawer" id="cart-drawer" aria-label="السلة">
+  <header><h2>السلة</h2><button class="close" id="cart-close" type="button" aria-label="إغلاق">×</button></header>
+  <div class="cart-body">
+    <div id="cart-body"></div>
+    <div class="cart-total" id="cart-total"></div>
+    <form id="order-form" hidden>
+      <div class="field"><label>الاسم</label><input id="o-name" required></div>
+      <div class="field"><label>الجوال (واتساب)</label><input id="o-phone" type="tel" required></div>
+      <div class="field"><label>العنوان</label><input id="o-addr"></div>
+      <div class="field"><label>ملاحظات</label><textarea id="o-notes" rows="2"></textarea></div>
+      <button class="btn green" type="button" data-wa style="width:100%">افتح واتساب بالطلب</button>
+      <button class="btn" type="button" data-copy style="width:100%;margin-top:8px">انسخ نص الطلب</button>
+      <p class="meta" id="order-msg" style="font-size:12.5px;color:var(--muted);margin:10px 0 0">مفيش دفع، ومفيش طلب بيتبعت لوحده.</p>
+    </form>
+  </div>
+</aside>
+
 <footer class="site">
   <div class="wrap">
     <div class="cols"><div><b style="color:var(--green)">سكينة</b><div>نموذج تصميم متجر</div></div>
     <div><a href="index.html#contact">تواصل</a></div></div>
-    <p class="legal">نموذج تصميم لعرض شكل صفحة منتج. مفيش بيع ولا استقبال طلبات ولا دفع. الصور من صفحات الموردين والأسعار للتوضيح.</p>
+    <p class="legal">نموذج تصميم لعرض شكل صفحة منتج. مفيش بيع ولا دفع ولا استقبال طلبات. الأسعار توضيحية والرسومات للنموذج.</p>
   </div>
 </footer>
 <script src="js/data.js"></script>
 <script src="js/app.js"></script>
+<!-- qalabi-group-footer -->
+<footer id="qg-footer" dir="rtl" lang="ar">
+<style>
+#qg-footer{background:#12141a;color:#e9e6df;margin:0;padding:34px 18px 26px;font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,system-ui,-apple-system,Arial,sans-serif;line-height:1.7;-webkit-text-size-adjust:100%}
+#qg-footer .qg-in{max-width:1080px;margin:0 auto}
+#qg-footer .qg-brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.2px;color:#fff}
+#qg-footer .qg-brand span.qg-dot{width:10px;height:10px;border-radius:50%;background:#ff5a3c;display:inline-block}
+#qg-footer p{margin:6px 0 0;font-size:14px;color:#a9a5a0}
+#qg-footer nav{display:flex;flex-wrap:wrap;gap:8px 16px;margin:18px 0 0;padding:0}
+#qg-footer nav a{color:#e9e6df;text-decoration:none;font-size:14.5px;border-bottom:1px solid transparent;padding:2px 0}
+#qg-footer nav a:hover{border-bottom-color:#ff5a3c;color:#fff}
+#qg-footer .qg-foot{margin-top:22px;padding-top:16px;border-top:1px solid #2b2f3a;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;font-size:13px;color:#8b8782}
+#qg-footer .qg-foot a{color:#c9c5bf;text-decoration:none}
+#qg-footer .qg-foot a:hover{color:#fff}
+@media(max-width:520px){#qg-footer{padding:26px 14px 20px}#qg-footer nav{gap:6px 14px}}
+</style>
+<div class="qg-in">
+  <div class="qg-brand"><span class="qg-dot" aria-hidden="true"></span>قالبي — مجموعة مواقع</div>
+  <p>كل موقع بيشتغل لوحده، وكلها بهوية واحدة. Independent sites, one identity.</p>
+  <nav aria-label="مواقع المجموعة">
+    <a href="https://qalabi.github.io/">الرئيسية</a>
+    <a href="https://qalabi.github.io/qalabi/">قالبي — قوالب</a>
+    <a href="https://qalabi.github.io/invoice-check/">مدقّق — فحص الفواتير</a>
+    <a href="https://qalabi.github.io/jobs-site/">الوظائف</a>
+    <a href="https://qalabi.github.io/channel-frequencies/">الترددات</a>
+    <a href="https://qalabi.github.io/books-forum/">منتدى الكتب</a>
+    <a href="https://qalabi.github.io/clinic-directory-world/">دليل العيادات</a>
+    <a href="https://qalabi.github.io/sakina/">سكينة</a>
+  </nav>
+  <div class="qg-foot">
+    <span>مجموعة قالبي — مواقع عربية وعالمية.</span>
+    <a href="https://qalabi.github.io/">كل المواقع في صفحة واحدة</a>
+  </div>
+</div>
+</footer>
 </body>
 </html>
