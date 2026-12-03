@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="ساعة أذان بشاشة كبيرة">
+  <rect width="600" height="600" fill="#F6F1E6"/>
+  <rect x="90" y="180" width="420" height="230" rx="26" fill="#22302A"/>
+  <rect x="116" y="206" width="368" height="140" rx="12" fill="#B9D6C2"/>
+  <text x="300" y="300" font-family="Courier,monospace" font-size="92" fill="#1B2A24" text-anchor="middle">05:12</text>
+  <rect x="116" y="356" width="170" height="46" rx="8" fill="#3C4C44"/>
+  <rect x="300" y="356" width="184" height="46" rx="8" fill="#3C4C44"/>
+  <path d="M200 410 h200 l26 44 H174 Z" fill="#0E3B2E"/>
+  <circle cx="480" cy="230" r="9" fill="#C6A15B"/>
+</svg>
