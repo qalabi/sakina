@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تم تأكيد الطلب — سكينة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="index.html">سكي<span>نة</span></a>
+  <a class="cart-btn" href="checkout.html">السلة (<b data-cart-count>0</b>)</a>
+</div></header>
+<div class="wrap" id="thanks-body" style="max-width:720px;padding:44px 20px 70px">
+  <h1 style="margin:0 0 8px">تم تسجيل طلبك</h1>
+  <p style="color:var(--muted);margin:0 0 22px">رقم الطلب: <b id="order-id" style="color:var(--green)">—</b></p>
+  <div class="pay-box">
+    <h3>الخطوة الأخيرة: الدفع</h3>
+    <p>المبلغ المطلوب: <b id="paypal-amount" style="color:var(--green)">—</b> — اضغط الزر وادفع نفس المبلغ عبر PayPal، وبعدها اكتب رقم العملية تحت.</p>
+    <a class="btn" id="paypal-link" href="https://www.paypal.me/qalabi795" target="_blank" rel="noopener">ادفع عبر PayPal</a>
+  </div>
+  <form id="tx-form" class="checkout" style="margin-top:22px">
+    <div class="field"><label>رقم عملية PayPal (Transaction ID)</label><input name="tx" placeholder="مثال: 7AB12345CD678901E" required></div>
+    <button class="btn green" type="submit" style="width:100%">أرسل رقم العملية</button>
+  </form>
+  <p class="legal">لو حصل خطأ في الدفع أو المبلغ، لا تعيد التحويل — راسلنا برقم الطلب أول. الشحن مشمول في السعر، ومدة التسليم المتوقعة مكتوبة على صفحة المنتج.</p>
+</div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
