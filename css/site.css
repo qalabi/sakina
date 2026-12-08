@@ -180,3 +180,4 @@ html[dir="rtl"] .cart-drawer{transform:translateX(-105%)}
 .cart-total{display:flex;justify-content:space-between;padding:14px 0;font-weight:800}
 .cart-drawer footer{padding:0 18px 18px}
 .cart-drawer .note{margin:0 0 12px}
+.brand .brand-mark{width:26px;height:26px;display:inline-block;vertical-align:-4px;margin-inline-end:7px}
