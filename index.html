@@ -44,7 +44,7 @@
     </header>
     <div class="content">
       <div class="h1row"><h1>واجهة متجر عربية، بكثافة بيانات وتصميم تختاره انت</h1>
-        <p class="sub">كل حاجة هنا شغالة في المتصفح: تبديل الألوان والخطوط، معاينة برابط واحد للعميل. الطلب لسه مش مفتوح، ومفيش دفع ومفيش سيرفر.</p></div>
+        <p class="sub">كل حاجة هنا شغالة في المتصفح: تبديل الألوان والخطوط، معاينة برابط واحد للعميل. الطلب لسه مش مفتوح، ومفيش دفع على الصفحة.</p></div>
 
       <div class="kpis">
         <div class="kpi"><b>6</b><span>منتجات في النموذج</span></div>
@@ -106,20 +106,12 @@
   <div class="wrap">
     <div class="cols"><div><b style="color:var(--green)">سكينة</b><div>نموذج تصميم متجر</div></div>
     <div><a href="#contact">تواصل</a></div></div>
-    <p class="legal">الصفحة دي نموذج تصميم (demo) لعرض شكل متجر عربي. مفيش بيع ولا دفع ولا استقبال طلبات على السيرفر. الأسعار توضيحية، والرسومات اتعملت للنموذج، ومفيش صور أو أسماء موردين.</p>
+    <p class="legal">الصفحة دي نموذج تصميم (demo) لعرض شكل متجر عربي. مفيش بيع ولا دفع ولا استقبال طلبات شراء. رسائل نموذج التواصل بتتحفظ عندنا وبتوصلنا. الأسعار توضيحية، والرسومات اتعملت للنموذج، ومفيش صور أو أسماء موردين.</p>
   </div>
 </footer>
 
 <script src="js/data.js"></script>
-<script>
-document.getElementById("inq").addEventListener("submit", async function(e){
-  e.preventDefault();
-  const d = Object.fromEntries(new FormData(e.target).entries());
-  try{ await fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
-    body:JSON.stringify({access_key:"5540ae43-bff3-4137-b36d-840a585f30c6", from_name:"Sakina demo", subject:`اهتمام بتصميم المتجر — ${d.name}`, "الاسم":d.name,"التواصل":d.contact,"ملاحظات":d.notes||"-"})}); }catch(err){}
-  e.target.innerHTML = '<div class="note">وصلتنا رسالتك، وهنرد عليك على وسيلة التواصل اللي كتبتها.</div>';
-});
-</script>
+<script src="sakina.js"></script>
 <script src="js/app.js"></script>
 
 <!-- masar-group-footer -->
