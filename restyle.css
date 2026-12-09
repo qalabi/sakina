@@ -20,3 +20,8 @@ html.client-view #full{display:none}
 .topbar .langbtn{margin-inline-start:auto}
 html[dir="ltr"] body{letter-spacing:0}
 html[dir="ltr"] .side nav a{justify-content:flex-start;gap:10px}
+/* الوضع الليلي: الروابط في شريط العرض وزرار اللغة محتاجة لون فاتح */
+html[data-theme="night"] .clientbar a,
+html[data-theme="night"] .langbtn{color:var(--gold)}
+html[data-theme="night"] .clientbar{background:#1F2C26;border-color:var(--line);color:#DCE3DD}
+html[data-theme="night"] .langbtn{background:transparent}
