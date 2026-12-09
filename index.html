@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ar" dir="rtl" data-theme="sand" data-font="tajawal">
 <head>
+<script>/* اللغة من الرابط: ?lang=en — بتتحدد قبل أي رندر */(function(){var l=null;try{l=new URLSearchParams(location.search).get('lang')}catch(e){}var e=l==='en';document.documentElement.lang=e?'en':'ar';document.documentElement.dir=e?'ltr':'rtl';})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>سكينة — نموذج متجر عربي: مبدّل تصميم ومعاينة للعميل، الطلب لسه مش مفتوح</title>
@@ -12,9 +13,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Cairo:wght@400;600;700&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css">
-<link rel="stylesheet" href="css/console.css">
-<link rel="stylesheet" href="restyle.css">
+<link rel="stylesheet" href="css/site.css?v=2">
+<link rel="stylesheet" href="css/console.css?v=2">
+<link rel="stylesheet" href="restyle.css?v=2">
 <link rel="canonical" href="https://qalabi.github.io/sakina/"><meta property="og:title" content="سكينة — نموذج متجر عربي: مبدّل تصميم ومعاينة للعميل، الطلب لسه مش مفتوح"><meta property="og:description" content="نموذج تصميم متجر عربي: مبدّل ألوان وخطوط، رابط معاينة للعميل. الطلب لسه مش مفتوح. نموذج عرض للتصميم."><meta property="og:url" content="https://qalabi.github.io/sakina/"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="سكينة"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "سكينة", "url": "https://qalabi.github.io/sakina/", "inLanguage": "ar", "description": "نموذج تصميم متجر عربي: مبدّل ألوان وخطوط، رابط معاينة للعميل. الطلب لسه مش مفتوح. نموذج عرض للتصميم.", "applicationCategory": "WebApplication", "operatingSystem": "Any"}</script>
 </head>
 <body class="app">
@@ -22,14 +23,14 @@
   <aside class="side">
     <a class="brand" href="index.html"><i></i><span>سكينة<small>نموذج تصميم متجر — بدون دفع</small></span></a>
     <nav>
-      <a href="#products" aria-current="page">المنتجات<span>6</span></a>
+      <a href="#products" aria-current="page">المنتجات<span data-count="products">6</span></a>
       <a href="#design">التصميم والمعاينة<span></span></a>
       <a href="#full">النموذج والنسخة الكاملة<span></span></a>
       <a href="#order">الطلب<span>مش مفتوح</span></a>
       <a href="#contact">تواصل<span></span></a>
     </nav>
     <div class="sblock"><h3>نظرة سريعة</h3><div class="mini">
-      <div><span>منتجات</span><b>6</b></div>
+      <div><span>منتجات</span><b data-count="products">6</b></div>
       <div><span>لوحات ألوان</span><b>3</b></div>
       <div><span>خطوط</span><b>3</b></div>
     </div></div>
@@ -47,7 +48,7 @@
         <p class="sub">كل حاجة هنا شغالة في المتصفح: تبديل الألوان والخطوط، معاينة برابط واحد للعميل. الطلب لسه مش مفتوح، ومفيش دفع على الصفحة.</p></div>
 
       <div class="kpis">
-        <div class="kpi"><b>6</b><span>منتجات في النموذج</span></div>
+        <div class="kpi"><b data-count="products">6</b><span>منتجات في النموذج</span></div>
         <div class="kpi"><b>3</b><span>لوحات ألوان</span></div>
         <div class="kpi"><b>3</b><span>خطوط عربية</span></div>
         <div class="kpi"><b>0</b><span>دفع على الصفحة</span></div>
@@ -60,7 +61,7 @@
       </div>
 
       <div class="panel" id="products">
-        <div class="panel-h">المنتجات <span class="m">6 منتجات · أسعار توضيحية · رسومات للنموذج</span></div>
+        <div class="panel-h">المنتجات <span class="m">أسعار توضيحية · رسومات للنموذج</span></div>
         <div id="grid"></div>
       </div>
 
@@ -110,9 +111,10 @@
   </div>
 </footer>
 
-<script src="js/data.js"></script>
+<script src="js/data.js?v=2"></script>
 <script src="sakina.js"></script>
-<script src="js/app.js"></script>
+<script src="js/app.js?v=2"></script>
+<script src="js/lang.js"></script>
 
 </body>
 </html>

@@ -2,7 +2,6 @@
   'use strict';
   var SB = 'https://looepytttvyowhtenmnp.supabase.co';
   var KEY = 'sb_publishable_plh7kOsXIUyhygzfOLwrGA_udznt6Df';
-  var MAIL = '5540ae43-bff3-4137-b36d-840a585f30c6';
   var busy = false;
 
   function makeRef() {
@@ -54,17 +53,7 @@
     }).then(function (r) {
       if (!r.ok) throw new Error('db ' + r.status);
       done(form, 'وصلتنا رسالتك، وهنرد عليك على وسيلة التواصل اللي كتبتها.', 'رقم رسالتك: ' + code);
-      try {
-        fetch('https://api.web3forms.com/submit', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({
-            access_key: MAIL, from_name: 'Sakina demo',
-            subject: 'اهتمام بتصميم المتجر — ' + row.name,
-            'الاسم': row.name, 'التواصل': row.contact, 'ملاحظات': row.notes || '-', 'رقم الرسالة': code
-          })
-        }).catch(function () {});
-      } catch (err) {}
+
     }).catch(function () {
       busy = false;
       if (btn) { btn.disabled = false; btn.textContent = label; }
