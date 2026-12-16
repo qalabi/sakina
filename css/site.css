@@ -6,7 +6,7 @@
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
 body{
-  font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-family:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif;
   background:var(--cream); color:var(--ink); line-height:1.7; font-size:16px;
   direction:rtl;
 }
@@ -110,8 +110,8 @@ footer.site a:hover{color:var(--green)}
 }
 
 /* ===== design picker: themes + fonts ===== */
-html[data-font="tajawal"] body{font-family:'Tajawal',system-ui,sans-serif}
-html[data-font="cairo"] body{font-family:'Cairo',system-ui,sans-serif}
+html[data-font="tajawal"] body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif}
+html[data-font="cairo"] body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif}
 html[data-font="almarai"] body{font-family:'Almarai',system-ui,sans-serif}
 
 html[data-theme="night"]{
