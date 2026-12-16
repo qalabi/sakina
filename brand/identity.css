@@ -30,3 +30,30 @@ header img[src$="brand/mark.svg"],.topbar img[src$="mark.svg"]{height:34px;width
 /* تباين: النص على اللون الأساسي حبر غامق حين لا يكفي الأبيض */
 .btn,.button,.cta,a.btn{{color:var(--id-ink)}}
 
+
+/* --- ١٦ ديسمبر ٢٠٢٦: طبقة عرض (كروت وأرقام وأزرار أوضح). مفيش تغيير في المحتوى
+   ولا في الأسعار ولا في اللينكات — تنسيق بس، وكل الألوان من متغيّرات الثيم
+   عشان مبدّل الثيم (sand/night، Cairo/Tajawal) يفضل شغال زي ما هو. --- */
+:root{--sk-sh:0 1px 2px rgba(16,24,40,.05),0 14px 32px -24px rgba(16,24,40,.5)}
+h1,h2{letter-spacing:-.02em}
+.panel{background:var(--cream,#fff);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sk-sh);margin:14px 0 20px}
+.panel-h{padding:14px 18px;font-size:14.5px}
+.panel-h .m{font-size:12px}
+.prow-dense{padding:14px 18px}
+.prow-dense:hover{background:var(--paper)}
+.prow-dense img{width:56px;height:56px;border-radius:12px}
+.prow-dense .pn{font-size:15px}
+.prow-dense .pp{font-size:17.5px;color:var(--green);letter-spacing:-.01em}
+.prow-dense .pspec span{font-size:11.5px;border-radius:999px;padding:2px 8px;background:var(--cream,#fff)}
+.kpi{background:var(--cream,#fff);border-radius:14px;padding:14px 14px 12px;box-shadow:var(--sk-sh)}
+.kpi b{font-size:28px;color:var(--green)}
+.kpi span{font-size:12px;margin-top:4px}
+.sk-save{background:var(--green);border-color:var(--green);color:#fff;border-radius:999px;padding:7px 15px;font-weight:700}
+.sk-save:hover{color:#fff;border-color:var(--green);filter:brightness(1.1)}
+.sk-save.on{background:var(--side2);color:var(--green);border-color:var(--green)}
+.sk-chip{border-radius:999px;padding:7px 14px;background:var(--cream,#fff)}
+.side nav a{border-radius:11px;padding:9px 12px}
+.btn,.button,a.btn{border-radius:999px;padding:12px 22px;transition:transform .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.sub{max-width:62ch}
+@media(max-width:640px){.panel{border-radius:14px}.prow-dense{padding:12px}.kpi b{font-size:24px}}
