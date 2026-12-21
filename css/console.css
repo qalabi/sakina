@@ -135,3 +135,5 @@ html[data-theme="night"] .prow-dense button{background:var(--gold);color:#0B2A21
 /* السعر توضيحي مش خصم: مفيش شطب ولا لون مخفّض */
 .prow-dense .pp{text-decoration:none}
 .prow-dense .pp em{display:block;font-style:normal;font-size:11px;font-weight:600;opacity:.75;margin-top:2px}
+
+html[data-theme="night"] .prow-dense .pp{color:var(--ink)}
