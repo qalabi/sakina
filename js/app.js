@@ -6,6 +6,8 @@ const EN = document.documentElement.lang === 'en';
 const money = n => "$" + Number(n).toFixed(2);
 const bySlug = s => PRODUCTS.find(p => p.slug === s);
 const CLIENT = new URLSearchParams(location.search).get('view') === 'client';
+/* القطع اللي التاجر اختارها وبيبعتهم للعميل في نفس الرابط */
+const PICKS = (new URLSearchParams(location.search).get('picks') || '').split(',').map(x => x.trim()).filter(Boolean);
 const THEMES = [['sand','صحراوي','#0E3B2E'],['night','ليلي','#111A17'],['rose','وردي','#7A2F45']];
 const THEME_EN = {sand:'Sand', night:'Night', rose:'Rose'};
 const FONTS = [['tajawal','Tajawal'],['cairo','Cairo'],['almarai','Almarai']];
@@ -99,7 +101,8 @@ function previewUrl(){
 /* رابط العرض للعميل: نفس التصميم من غير لوحة التحكم (view=client). */
 function clientUrl(){
   const u = previewUrl();
-  return u + (u.indexOf('?') >= 0 ? '&' : '?') + 'view=client';
+  const picks = readSaved();
+  return u + (u.indexOf('?') >= 0 ? '&' : '?') + 'view=client' + (picks.length ? '&picks=' + picks.map(encodeURIComponent).join(',') : '');
 }
 
 /* ---------- rendering ---------- */
@@ -197,7 +200,7 @@ function fillCounts(){
 /* ---------- فلترة وترتيب ومفضلة / filters, sort, saved ---------- */
 const FILTER = { cat: 'all', sort: 'default', saved: false };
 const CATS = [['all','catAll'],['devices','catDevices'],['prayer','catPrayer'],['counter','catCounter'],['gift','catGift']];
-function readSaved(){ try { return JSON.parse(localStorage.getItem('sk-saved') || '[]'); } catch(e){ return []; } }
+function readSaved(){ if (CLIENT && PICKS.length) return PICKS.slice(); try { return JSON.parse(localStorage.getItem('sk-saved') || '[]'); } catch(e){ return []; } }
 function writeSaved(x){ try { localStorage.setItem('sk-saved', JSON.stringify(x)); } catch(e){} }
 function isSaved(slug){ return readSaved().indexOf(slug) !== -1; }
 
@@ -336,5 +339,17 @@ document.addEventListener('DOMContentLoaded', () => {
   clientView();
   applyDesign(design, false);
   renderPicker(); renderToolbar(); renderGrid(); renderRecent(); renderProduct(); renderWhy(); wireContactForm();
+  if (CLIENT && PICKS.length) {
+    FILTER.saved = true;
+    const g = $('#grid');
+    if (g && g.parentNode) {
+      const note = document.createElement('p');
+      note.className = 'picks-note';
+      note.style.cssText = 'margin:0 0 12px;font-size:13px;color:var(--muted)';
+      note.textContent = EN ? 'These are the pieces picked for you (' + PICKS.length + ').' : 'دي القطع اللي اختارها لك (' + PICKS.length + ').';
+      g.parentNode.insertBefore(note, g);
+    }
+    renderToolbar(); renderGrid();
+  }
   $('#q')?.addEventListener('input', renderGrid);
 });
