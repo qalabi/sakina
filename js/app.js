@@ -22,7 +22,7 @@ const T = {
     ? 'The link carries the colours and font you picked, so you can send it to the client as it is.'
     : 'الرابط بيحمل التصميم والخط اللي اخترتهم، فتقدر تبعته للعميل يشوفه من غير ما يظبط أي حاجة.',
   previewUrl: EN ? 'Preview link' : 'رابط المعاينة',
-  priceNote: EN ? 'illustrative price' : 'سعر توضيحي',
+  priceNote: EN ? 'estimated price' : 'سعر تقديري',
   recTitle: EN ? 'Recently viewed' : 'شوهد مؤخرًا',
   recHint: EN ? 'Saved on your device only.' : 'محفوظ على جهازك بس.',
   soon: EN ? 'Ordering not open yet' : 'الطلب لسه مش مفتوح',
@@ -52,8 +52,8 @@ const T = {
   sortDesc: EN ? 'Price: high to low' : 'السعر: من الأعلى',
   sortAz: EN ? 'Name: A to Z' : 'الاسم: أ إلى ي',
   saved: EN ? 'Saved' : 'المفضلة',
-  save: EN ? 'Save' : 'احفظ',
-  savedOn: EN ? 'Saved ✓' : 'محفوظ ✓',
+  save: EN ? 'Add to the view' : 'أضف للعرض',
+  savedOn: EN ? 'In the view ✓' : 'مضاف للعرض ✓',
   noneSaved: EN ? 'No saved products yet. Tap Save on any product.' : 'مفيش منتج محفوظ لسه. دوس «احفظ» على أي منتج.',
   similar: EN ? 'Similar products' : 'منتجات مشابهة',
   faq: EN ? 'Common questions' : 'أسئلة شائعة',
@@ -119,12 +119,18 @@ function cardHTML(p){
     <div class="pact">
       <div class="pp">${money(p.price)}<em>${T.priceNote}</em></div>
       <button type="button" class="sk-save${isSaved(p.slug) ? ' on' : ''}" data-save="${p.slug}" aria-pressed="${isSaved(p.slug)}">${isSaved(p.slug) ? T.savedOn : T.save}</button>
-      <span class="soon">${T.soon}</span>
     </div>
   </div>`;
 }
 function renderGrid(){
   const g = $('#grid'); if (!g) return;
+  if (g.parentNode && !document.querySelector('.soon-line')) {
+    const line = document.createElement('p');
+    line.className = 'soon-line';
+    line.style.cssText = 'margin:0 0 10px;font-size:12.5px;color:var(--muted)';
+    line.textContent = T.soon;
+    g.parentNode.insertBefore(line, g);
+  }
   const list = visibleProducts();
   g.innerHTML = list.length ? list.map(cardHTML).join('')
     : '<div style="padding:22px;color:var(--muted);font-size:13px">' + (FILTER.saved && !($('#q')?.value || '').trim() ? T.noneSaved : T.none) + '</div>';
