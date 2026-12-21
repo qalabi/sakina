@@ -21,6 +21,8 @@ const T = {
     : 'الرابط بيحمل التصميم والخط اللي اخترتهم، فتقدر تبعته للعميل يشوفه من غير ما يظبط أي حاجة.',
   previewUrl: EN ? 'Preview link' : 'رابط المعاينة',
   priceNote: EN ? 'illustrative price' : 'سعر توضيحي',
+  recTitle: EN ? 'Recently viewed' : 'شوهد مؤخرًا',
+  recHint: EN ? 'Saved on your device only.' : 'محفوظ على جهازك بس.',
   soon: EN ? 'Ordering not open yet' : 'الطلب لسه مش مفتوح',
   none: EN ? 'No product matches that word in the demo. Try another.' : 'مفيش منتج بالاسم ده في النموذج. جرّب كلمة تانية.',
   productNote: EN ? 'illustrative price in the demo' : 'سعر توضيحي في النموذج',
@@ -145,6 +147,7 @@ function renderProduct(){
       <p class="soon-note"><b>${T.soonNote}</b>${T.soonNote2}</p>
       <p class="meta" style="margin-top:14px">${T.drawings}</p>
     </div>`;
+  pushRecent(p.slug);
   renderProductExtras(p);
   renderProductSeo(p);
 }
@@ -197,6 +200,28 @@ const CATS = [['all','catAll'],['devices','catDevices'],['prayer','catPrayer'],[
 function readSaved(){ try { return JSON.parse(localStorage.getItem('sk-saved') || '[]'); } catch(e){ return []; } }
 function writeSaved(x){ try { localStorage.setItem('sk-saved', JSON.stringify(x)); } catch(e){} }
 function isSaved(slug){ return readSaved().indexOf(slug) !== -1; }
+
+/* شوهد مؤخرًا — زي سلة وShopify: آخر المنتجات اللي الزائر فتحها، على جهازه بس */
+function readRecent(){ try { var a = JSON.parse(localStorage.getItem('sk-recent') || '[]'); return Array.isArray(a) ? a : []; } catch(e){ return []; } }
+function pushRecent(slug){
+  if (!slug) return;
+  var a = readRecent().filter(function(x){ return x !== slug; });
+  a.unshift(slug);
+  try { localStorage.setItem('sk-recent', JSON.stringify(a.slice(0, 8))); } catch(e){}
+}
+function renderRecent(){
+  var host = $('#recent'); if (!host) return;
+  var items = readRecent().map(bySlug).filter(Boolean);
+  if (!items.length) { host.hidden = true; host.innerHTML = ''; return; }
+  host.hidden = false;
+  host.innerHTML = '<div class="panel-h">' + T.recTitle + ' <span class="m">' + T.recHint + '</span></div>' +
+    '<div class="rec-grid">' + items.slice(0, 6).map(function(p){
+      var name = EN ? p.nameEn : p.name;
+      return '<a class="rec-card" href="product.html?p=' + p.slug + '">' +
+        '<img src="' + p.img + '" alt="' + name + '" loading="lazy">' +
+        '<b>' + name + '</b><span>' + money(p.price) + '</span></a>';
+    }).join('') + '</div>';
+}
 function toggleSaved(slug){
   const x = readSaved(), i = x.indexOf(slug);
   if (i === -1) x.push(slug); else x.splice(i, 1);
@@ -310,6 +335,6 @@ document.addEventListener('DOMContentLoaded', () => {
   fillCounts();
   clientView();
   applyDesign(design, false);
-  renderPicker(); renderToolbar(); renderGrid(); renderProduct(); renderWhy(); wireContactForm();
+  renderPicker(); renderToolbar(); renderGrid(); renderRecent(); renderProduct(); renderWhy(); wireContactForm();
   $('#q')?.addEventListener('input', renderGrid);
 });
