@@ -1,3 +1,12 @@
+/* سكينة — اختيار اللغة يتحفظ: ?lang=en|ar بيسجّل الاختيار، والزائر بيرجع بلغته. */
+(function () {
+  try {
+    var m = /[?&]lang=(en|ar)\b/.exec(location.search);
+    if (m) localStorage.setItem('sk-lang', m[1]);
+    var s = m ? m[1] : localStorage.getItem('sk-lang');
+    if (s === 'en') { document.documentElement.lang = 'en'; document.documentElement.dir = 'ltr'; }
+  } catch (e) {}
+})();
 /* سكينة — الترجمة الإنجليزية للصفحة (‎?lang=en‎). النصوص الثابتة في الـHTML
    بتتبدل من القاموس ده، والنصوص اللي بيبنيها app.js بتتبني إنجليزي من الأصل.
    لو كلمة مش موجودة في القاموس بتفضل عربي — مفيش نص مخترع. */
