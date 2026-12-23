@@ -108,12 +108,12 @@ function clientUrl(){
 /* ---------- rendering ---------- */
 function cardHTML(p){
   const name = EN ? p.nameEn : p.name;
-  const alt = EN ? p.name : p.nameEn;
+  const alt = EN ? '' : p.nameEn;
   const specs = EN && p.specsEn ? p.specsEn : p.specs;
   return `<div class="prow-dense">
     <a href="product.html?p=${p.slug}"><img src="${p.img}" alt="${name}" loading="lazy"></a>
     <div>
-      <div class="pn"><a href="product.html?p=${p.slug}" style="color:inherit;text-decoration:none">${name}</a><small>${alt}</small></div>
+      <div class="pn"><a href="product.html?p=${p.slug}" style="color:inherit;text-decoration:none">${name}</a>${alt ? '<small>' + alt + '</small>' : ''}</div>
       <div class="pspec">${specs.slice(0,3).map(s => `<span>${s}</span>`).join('')}</div>
     </div>
     <div class="pact">
@@ -141,14 +141,14 @@ function renderProduct(){
   const slug = new URLSearchParams(location.search).get('p');
   const p = bySlug(slug) || PRODUCTS[0];
   const name = EN ? p.nameEn : p.name;
-  const alt = EN ? p.name : p.nameEn;
+  const alt = EN ? '' : p.nameEn;
   const desc = EN && p.descEn ? p.descEn : p.desc;
   const specs = EN && p.specsEn ? p.specsEn : p.specs;
   document.title = name + ' — ' + T.productTitle;
   host.innerHTML = `
     <div class="photo"><img src="${p.img}" alt="${name}"></div>
     <div>
-      <div class="meta" style="color:var(--muted);font-size:14px">${alt}</div>
+      ${alt ? '<div class="meta" style="color:var(--muted);font-size:14px">' + alt + '</div>' : ''}
       <h1>${name}</h1>
       <div class="p">${money(p.price)} <span style="font-size:13px;color:var(--muted);font-weight:400">${T.productNote}</span></div>
       <p>${desc}</p>
