@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="sand" data-font="tajawal">
+<head>
+<script>/* اللغة من الرابط: ?lang=en — بتتحدد قبل أي رندر */(function(){var l=null;try{l=new URLSearchParams(location.search).get('lang')}catch(e){}var e=l==='en';document.documentElement.lang=e?'en':'ar';document.documentElement.dir=e?'ltr':'rtl';})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>السلة — سكينة (نموذج تصميم، الدفع مقفول)</title>
+<meta name="description" content="سلة نموذج تصميم متجر سكينة: كميات وإجمالي بالدولار، وتحويل لعملة الزائر للعرض. الدفع مقفول — النموذج للعرض فقط.">
+<meta name="robots" content="noindex, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Cairo:wght@600;700&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=4">
+<link rel="stylesheet" href="restyle.css?v=7">
+<link rel="stylesheet" href="css/shop.css?v=1">
+<link rel="stylesheet" href="brand/identity.css?v=21">
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="icon" href="brand/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<meta name="theme-color" content="#C6A15B">
+<style id="typeScale">
+html{font-size:16px}
+html body{font-size:15px !important;line-height:1.7}
+h1,h2,h3,h4,h5,h6{margin-block-start:0;line-height:1.25}
+h1{font-size:clamp(26px,2.2vw + 18px,42px) !important}
+h2{font-size:clamp(22px,1.6vw + 16px,32px) !important}
+small,.note,.muted{font-size:13px}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img class="brand-mark" src="brand/mark.svg" alt="" width="26" height="26">سكي<span>نة</span></a>
+    <nav class="main"><a href="index.html#products">المنتجات</a><a href="index.html#design">التصميم</a><a href="index.html#full">النموذج والنسخة الكاملة</a></nav>
+  </div>
+</header>
+<div class="wrap" style="padding-top:26px;max-width:880px">
+  <p style="color:var(--muted);font-size:14px;margin:0 0 10px"><a href="index.html#products">→ كل المنتجات</a></p>
+  <h1 style="margin:0 0 8px">السلة</h1>
+  <p class="sk-banner" id="demo-banner">دي سلة <b>نموذج تصميم</b>: المنتجات والصور والأسعار للعرض، ومفيش دفع ولا استلام فلوس. السلة بتتحفظ على جهازك بس.</p>
+  <div id="cart-root"></div>
+  <div id="cart-summary" style="margin-top:6px">
+    <div class="sk-total"><span>الإجمالي (<span id="cart-count-line">0</span> قطعة)</span><span id="cart-subtotal">$0.00</span></div>
+    <div class="sk-currow"><label for="sk-cur">اعرض بعملة تانية</label><select id="sk-cur"></select><span>السعر الأساسي بالدولار — التحويل للعرض بس</span></div>
+    <p class="sk-note">الشحن والضرايب ما بيتحسبوش هنا: لسه مفيش مورد ولا شحن متفق عليه.</p>
+  </div>
+  <h2 style="margin:30px 0 10px">الدفع</h2>
+  <div id="pay-box"></div>
+  <p class="sk-note" id="pay-note"></p>
+</div>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols"><div><b style="color:var(--green)">سكينة</b><div>نموذج تصميم متجر</div></div>
+    <div><a href="index.html#contact">تواصل</a></div></div>
+    <p class="legal">سكينة نموذج تصميم. مفيش بيع ولا دفع ولا استقبال طلبات. الأسعار توضيحية والرسومات للنموذج.</p>
+  </div>
+</footer>
+<script src="js/data.js?v=2"></script>
+<script src="js/flags.js"></script>
+<script src="js/shop.js?v=2"></script>
+<script>
+/* نصوص صفحة السلة بالإنجليزي */
+(function(){
+  if (document.documentElement.lang !== 'en') return;
+  var set=function(sel,txt){var e=document.querySelector(sel);if(e)e.textContent=txt};
+  document.title='Cart — Sakina (design demo, payment closed)';
+  set('h1','Cart');
+  document.getElementById('demo-banner').innerHTML='This is a <b>design-demo</b> cart: the products, images and prices are for display, and there is no payment and no money collected. The cart is saved on your device only.';
+  var t=document.querySelector('.sk-total span'); if(t) t.innerHTML='Total (<span id="cart-count-line">0</span> items)';
+  document.querySelector('.sk-currow label').textContent='Show in another currency';
+  document.querySelector('.sk-currow span').textContent='Base price is in US dollars — conversion is display only';
+  document.querySelector('.sk-note').textContent='Shipping and taxes are not calculated here: there is no supplier or agreed shipping yet.';
+  var h2=document.querySelectorAll('h2')[0]; if(h2) h2.textContent='Payment';
+  var nav=document.querySelectorAll('.bar .main a');
+  var nv=['Products','Design','The demo & full version'];
+  nav.forEach(function(a,i){ if(nv[i]) a.textContent=nv[i] });
+  var bc=document.querySelector('p a[href="index.html#products"]'); if(bc) bc.textContent='→ All products';
+  var br=document.querySelector('.brand'); if(br) br.innerHTML=br.innerHTML.replace('سكي<span>نة</span>','Sakina');
+  var lgl=document.querySelector('.legal'); if(lgl) lgl.textContent='Sakina is a design demo. No selling, no payment and no orders are accepted. Prices are illustrative and the artwork is for the demo.';
+})();
+</script>
+</body>
+</html>

@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://qalabi.github.io/sakina/sitemap.xml
+Disallow: /cart.html
+Sitemap: https://sakina-7ur.pages.dev/sitemap.xml
