@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="سجادة صلاة">
+  <rect width="600" height="600" fill="#F6F1E6"/>
+  <path d="M190 120 h220 v360 h-220 z" fill="#0E3B2E"/>
+  <path d="M210 140 h180 v320 h-180 z" fill="#F7F2E8"/>
+  <path d="M300 176 c46 34 46 200 0 250 c-46 -50 -46 -216 0 -250 z" fill="#C6A15B" opacity=".55"/>
+  <path d="M300 200 c30 30 30 170 0 210 c-30 -40 -30 -180 0 -210 z" fill="#0E3B2E" opacity=".18"/>
+  <g stroke="#0E3B2E" stroke-width="6" stroke-linecap="round">
+    <path d="M190 480 v28"/><path d="M216 480 v28"/><path d="M242 480 v28"/><path d="M268 480 v28"/>
+    <path d="M294 480 v28"/><path d="M320 480 v28"/><path d="M346 480 v28"/><path d="M372 480 v28"/><path d="M398 480 v28"/>
+  </g>
+  <rect x="190" y="120" width="220" height="14" fill="#C6A15B"/>
+</svg>

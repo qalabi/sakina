@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /cart.html
+Sitemap: https://sakina-7ur.pages.dev/sitemap.xml

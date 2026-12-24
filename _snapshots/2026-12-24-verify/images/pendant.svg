@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="معلق سيارة">
+  <rect width="600" height="600" fill="#F6F1E6"/>
+  <rect x="120" y="96" width="360" height="34" rx="17" fill="#22302A"/>
+  <path d="M300 130 v70" stroke="#C6A15B" stroke-width="8"/>
+  <circle cx="300" cy="212" r="14" fill="none" stroke="#C6A15B" stroke-width="8"/>
+  <path d="M300 226 v40" stroke="#C6A15B" stroke-width="6"/>
+  <rect x="228" y="266" width="144" height="200" rx="20" fill="#0E3B2E"/>
+  <rect x="246" y="286" width="108" height="160" rx="12" fill="#F7F2E8"/>
+  <text x="300" y="330" font-family="Georgia,serif" font-size="24" fill="#0E3B2E" text-anchor="middle">سبحان</text>
+  <text x="300" y="366" font-family="Georgia,serif" font-size="24" fill="#0E3B2E" text-anchor="middle">الذي سخّر</text>
+  <text x="300" y="402" font-family="Georgia,serif" font-size="24" fill="#0E3B2E" text-anchor="middle">لنا هذا</text>
+  <path d="M300 466 v34" stroke="#C6A15B" stroke-width="6"/>
+  <g fill="#C6A15B"><circle cx="290" cy="510" r="7"/><circle cx="300" cy="522" r="7"/><circle cx="310" cy="510" r="7"/></g>
+</svg>
