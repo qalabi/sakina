@@ -100,6 +100,7 @@
     'نة': 'na',
     'التصميم': 'Design',
     'من مجموعة مسار': 'Masar · group of sites',
+    "من مجموعة مسار — حسابك في كل المواقع": "From the Masar group — your account across all its sites",
     'حسابك في كل المواقع': 'your account across all sites',
     '→ كل المنتجات': '→ All products',
     'النموذج ده للعرض': 'This demo is for display',
