@@ -23,3 +23,6 @@ Latest snapshot: `_snapshots/2026-12-24/` (17 files, index.html 11,504 bytes, js
 ## Note
 
 Files under `site/` are what `wrangler pages deploy site/` publishes. Files at the repository root are the older layout and are **not** what the live site serves.
+
+## 2026-12-26 deploy
+Uploaded the Masar footer line + the shared mail block (masar-mail.js v3) via the Cloudflare dashboard (Direct Upload, Production). Snapshot of what was live before the upload is in _snapshots/2026-12-26/ with its MANIFEST. Verified live after the deploy.
