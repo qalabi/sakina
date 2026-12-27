@@ -1,0 +1,152 @@
+{
+ "index.html": {
+  "ar": {
+   "title": "سكينة — نموذج متجر عربي: مبدّل تصميم وسلة شغالة، والدفع مقفول",
+   "desc": "نموذج تصميم متجر عربي: مبدّل ألوان وخطوط، رابط معاينة للعميل، وسلة بتتحفظ على جهاز الزائر. المنتجات والأسعار للعرض، والدفع مقفول."
+  },
+  "en": {
+   "title": "Sakina — Arabic store design demo: design switcher and working cart, payment closed",
+   "desc": "An Arabic store design demo: colour and font switcher, one preview link for the client, and a cart saved on the visitor's device. Products and prices are for display and payment is closed."
+  },
+  "fr": {
+   "title": "Sakina — démo de design de boutique arabe : changeur de design et panier actif, paiement fermé",
+   "desc": "Une démo de design de boutique arabe : changeur de couleurs et de polices, un lien de prévisualisation pour le client et un panier enregistré sur l'appareil du visiteur. Les produits et les prix sont donnés à titre indicatif et le paiement est fermé."
+  },
+  "es": {
+   "title": "Sakina — demo de diseño de tienda árabe: selector de diseño y carrito activo, pago cerrado",
+   "desc": "Una demo de diseño de tienda árabe: selector de colores y tipografías, un enlace de vista previa para el cliente y un carrito guardado en el dispositivo del visitante. Los productos y los precios son solo para mostrar y el pago está cerrado."
+  },
+  "de": {
+   "title": "Sakina — Design-Demo für einen arabischen Shop: Design-Umschalter und laufender Warenkorb, Zahlung geschlossen",
+   "desc": "Eine Design-Demo für einen arabischen Shop: Umschalter für Farben und Schriften, ein Vorschau-Link für den Kunden und ein Warenkorb, der auf dem Gerät des Besuchers gespeichert wird. Produkte und Preise dienen nur der Ansicht, die Zahlung ist geschlossen."
+  },
+  "pt": {
+   "title": "Sakina — demo de design de loja árabe: seletor de design e carrinho a funcionar, pagamento fechado",
+   "desc": "Uma demo de design de loja árabe: seletor de cores e tipos de letra, uma ligação de pré-visualização para o cliente e um carrinho guardado no dispositivo do visitante. Os produtos e os preços são apenas para mostrar e o pagamento está fechado."
+  },
+  "ru": {
+   "title": "Sakina — демо дизайна арабского магазина: переключатель дизайна и работающая корзина, оплата закрыта",
+   "desc": "Демо дизайна арабского магазина: переключатель цветов и шрифтов, одна ссылка предпросмотра для клиента и корзина, которая сохраняется на устройстве посетителя. Товары и цены показаны для примера, оплата закрыта."
+  },
+  "zh": {
+   "title": "Sakina — 阿拉伯语商店设计演示：设计切换器与可用购物车，支付已关闭",
+   "desc": "阿拉伯语商店设计演示：颜色与字体切换、一条给客户的预览链接，以及保存在访客设备上的购物车。商品和价格仅作展示，支付已关闭。"
+  },
+  "hi": {
+   "title": "Sakina — अरबी दुकान डिज़ाइन डेमो: डिज़ाइन बदलें और चालू कार्ट, भुगतान बंद",
+   "desc": "अरबी दुकान का डिज़ाइन डेमो: रंग और फ़ॉन्ट बदलें, ग्राहक के लिए एक पूर्वावलोकन लिंक, और आगंतुक के डिवाइस पर सहेजा कार्ट। उत्पाद और कीमतें सिर्फ़ दिखाने के लिए हैं और भुगतान बंद है।"
+  },
+  "id": {
+   "title": "Sakina — demo desain toko Arab: pengubah desain dan keranjang aktif, pembayaran ditutup",
+   "desc": "Demo desain toko berbahasa Arab: pengubah warna dan font, satu tautan pratinjau untuk klien, dan keranjang yang tersimpan di perangkat pengunjung. Produk dan harga hanya untuk tampilan dan pembayaran ditutup."
+  },
+  "tr": {
+   "title": "Sakina — Arapça mağaza tasarım demosu: tasarım değiştirici ve çalışan sepet, ödeme kapalı",
+   "desc": "Arapça bir mağaza için tasarım demosu: renk ve yazı tipi değiştirici, müşteri için tek önizleme bağlantısı ve ziyaretçinin cihazında saklanan sepet. Ürünler ve fiyatlar yalnızca gösterim içindir, ödeme kapalıdır."
+  },
+  "ur": {
+   "title": "Sakina — عربی دکان ڈیزائن ڈیمو: ڈیزائن بدلیں اور چلتا کارٹ، ادائیگی بند",
+   "desc": "عربی دکان کا ڈیزائن ڈیمو: رنگ اور فونٹ بدلیں، گاہک کے لیے ایک پیش نظارہ لنک، اور مہمان کے ڈیوائس پر محفوظ کارٹ۔ مصنوعات اور قیمتیں صرف دکھانے کے لیے ہیں اور ادائیگی بند ہے۔"
+  }
+ },
+ "product.html": {
+  "ar": {
+   "title": "صفحة منتج — نموذج تصميم",
+   "desc": "صفحة منتج داخل نموذج تصميم متجر عربي: رسمة، وصف، مواصفات، وإضافة للسلة. نموذج عرض، بدون بيع أو دفع."
+  },
+  "en": {
+   "title": "Product page — design demo",
+   "desc": "A product page inside an Arabic store design demo: illustration, description, specs and add to cart. A display demo, with no sale and no payment."
+  },
+  "fr": {
+   "title": "Page produit — démo de design",
+   "desc": "Une page produit dans une démo de design de boutique arabe : illustration, description, caractéristiques et ajout au panier. Une démo d'affichage, sans vente ni paiement."
+  },
+  "es": {
+   "title": "Página de producto — demo de diseño",
+   "desc": "Una página de producto dentro de una demo de diseño de tienda árabe: ilustración, descripción, especificaciones y añadir al carrito. Una demo de muestra, sin venta ni pago."
+  },
+  "de": {
+   "title": "Produktseite — Design-Demo",
+   "desc": "Eine Produktseite in einer Design-Demo für einen arabischen Shop: Illustration, Beschreibung, technische Daten und In-den-Warenkorb. Eine Ansichts-Demo, ohne Verkauf und ohne Zahlung."
+  },
+  "pt": {
+   "title": "Página de produto — demo de design",
+   "desc": "Uma página de produto dentro de uma demo de design de loja árabe: ilustração, descrição, especificações e adicionar ao carrinho. Uma demo de mostra, sem venda nem pagamento."
+  },
+  "ru": {
+   "title": "Страница товара — демо дизайна",
+   "desc": "Страница товара в демо дизайна арабского магазина: изображение, описание, характеристики и добавление в корзину. Демо для показа, без продажи и оплаты."
+  },
+  "zh": {
+   "title": "商品页 — 设计演示",
+   "desc": "阿拉伯语商店设计演示中的商品页：插图、描述、规格和加入购物车。仅供展示的演示，不销售、不收款。"
+  },
+  "hi": {
+   "title": "उत्पाद पेज — डिज़ाइन डेमो",
+   "desc": "अरबी दुकान डिज़ाइन डेमो में उत्पाद पेज: चित्र, विवरण, विशेषताएँ और कार्ट में जोड़ें। सिर्फ़ दिखाने का डेमो, न बिक्री न भुगतान।"
+  },
+  "id": {
+   "title": "Halaman produk — demo desain",
+   "desc": "Halaman produk di dalam demo desain toko berbahasa Arab: ilustrasi, deskripsi, spesifikasi dan tambah ke keranjang. Demo tampilan, tanpa penjualan dan tanpa pembayaran."
+  },
+  "tr": {
+   "title": "Ürün sayfası — tasarım demosu",
+   "desc": "Arapça mağaza tasarım demosunda bir ürün sayfası: çizim, açıklama, özellikler ve sepete ekle. Satış ve ödeme olmayan bir gösterim demosu."
+  },
+  "ur": {
+   "title": "مصنوعات کا صفحہ — ڈیزائن ڈیمو",
+   "desc": "عربی دکان ڈیزائن ڈیمو میں مصنوعات کا صفحہ: تصویر، تفصیل، خصوصیات اور کارٹ میں ڈالیں۔ صرف دکھانے کا ڈیمو، نہ فروخت نہ ادائیگی۔"
+  }
+ },
+ "cart.html": {
+  "ar": {
+   "title": "السلة — سكينة (نموذج تصميم، الدفع مقفول)",
+   "desc": "سلة نموذج تصميم متجر سكينة: كميات وإجمالي بالدولار، وتحويل لعملة الزائر للعرض. الدفع مقفول — النموذج للعرض فقط."
+  },
+  "en": {
+   "title": "Cart — Sakina (design demo, payment closed)",
+   "desc": "The cart in the Sakina store design demo: quantities and a dollar total, with conversion to the visitor's currency for display. Payment is closed; the demo is for display only."
+  },
+  "fr": {
+   "title": "Panier — Sakina (démo de design, paiement fermé)",
+   "desc": "Le panier de la démo de design de la boutique Sakina : quantités et total en dollars, avec conversion dans la devise du visiteur pour l'affichage. Le paiement est fermé ; la démo est uniquement pour la présentation."
+  },
+  "es": {
+   "title": "Carrito — Sakina (demo de diseño, pago cerrado)",
+   "desc": "El carrito de la demo de diseño de la tienda Sakina: cantidades y total en dólares, con conversión a la moneda del visitante solo para mostrar. El pago está cerrado; la demo es solo para presentación."
+  },
+  "de": {
+   "title": "Warenkorb — Sakina (Design-Demo, Zahlung geschlossen)",
+   "desc": "Der Warenkorb in der Design-Demo des Sakina-Shops: Mengen und eine Dollarsumme, zur Ansicht in die Währung des Besuchers umgerechnet. Die Zahlung ist geschlossen; die Demo dient nur der Ansicht."
+  },
+  "pt": {
+   "title": "Carrinho — Sakina (demo de design, pagamento fechado)",
+   "desc": "O carrinho da demo de design da loja Sakina: quantidades e total em dólares, com conversão para a moeda do visitante apenas para mostrar. O pagamento está fechado; a demo é só para apresentação."
+  },
+  "ru": {
+   "title": "Корзина — Sakina (демо дизайна, оплата закрыта)",
+   "desc": "Корзина в демо дизайна магазина Sakina: количества и сумма в долларах с пересчётом в валюту посетителя для показа. Оплата закрыта; демо только для показа."
+  },
+  "zh": {
+   "title": "购物车 — Sakina（设计演示，支付已关闭）",
+   "desc": "Sakina 商店设计演示中的购物车：数量和美元总额，并按访客货币折算用于展示。支付已关闭，演示仅供展示。"
+  },
+  "hi": {
+   "title": "कार्ट — Sakina (डिज़ाइन डेमो, भुगतान बंद)",
+   "desc": "Sakina दुकान डिज़ाइन डेमो का कार्ट: मात्रा और डॉलर में कुल, मेहमान की मुद्रा में सिर्फ़ दिखाने के लिए बदला गया। भुगतान बंद है; डेमो सिर्फ़ दिखाने के लिए है।"
+  },
+  "id": {
+   "title": "Keranjang — Sakina (demo desain, pembayaran ditutup)",
+   "desc": "Keranjang di demo desain toko Sakina: jumlah dan total dolar, dengan konversi ke mata uang pengunjung hanya untuk tampilan. Pembayaran ditutup; demo hanya untuk tampilan."
+  },
+  "tr": {
+   "title": "Sepet — Sakina (tasarım demosu, ödeme kapalı)",
+   "desc": "Sakina mağaza tasarım demosundaki sepet: adetler ve dolar toplamı, ziyaretçinin para birimine yalnızca gösterim için çevrilir. Ödeme kapalıdır; demo yalnızca gösterim içindir."
+  },
+  "ur": {
+   "title": "کارٹ — Sakina (ڈیزائن ڈیمو، ادائیگی بند)",
+   "desc": "Sakina دکان ڈیزائن ڈیمو کا کارٹ: تعداد اور ڈالر میں کل، مہمان کی کرنسی میں صرف دکھانے کے لیے بدلا گیا۔ ادائیگی بند ہے؛ ڈیمو صرف دکھانے کے لیے ہے۔"
+  }
+ }
+}

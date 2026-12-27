@@ -10,7 +10,13 @@
   try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
   var stored = null;
   try { stored = localStorage.getItem('sk-lang'); } catch (e) {}
-  var lang = q || stored || 'ar';
+  /* المسار بيحكم: /fr/ يعني فرنسي، و?lang= بقى تحويل بيتعمل قبل الرسم */
+  var pathLang = null;
+  try {
+    var mm = /^\/([a-z]{2})(\/|$)/.exec(location.pathname);
+    if (mm && mm[1] !== 'ar' && LANGS.indexOf(mm[1]) > -1) pathLang = mm[1];
+  } catch (e) {}
+  var lang = pathLang || q || stored || 'ar';
   if (LANGS.indexOf(lang) < 0) lang = 'ar';
   if (q) { try { localStorage.setItem('sk-lang', lang); } catch (e) {} }
   window.SK_LANG = lang;
@@ -75,9 +81,13 @@
       sel.appendChild(o);
     });
     sel.addEventListener('change', function () {
-      var u = new URL(location.href);
-      u.searchParams.set('lang', sel.value);
-      location.href = u.toString();
+      /* تبديل اللغة = مسار تاني، مش باراميتر */
+      var M = {}; LANGS.forEach(function (l) { M[l] = (l === 'ar') ? '/' : '/' + l + '/'; });
+      var rest = location.pathname.replace(/^\/[a-z]{2}(\/|$)/, '/');
+      if (!rest) rest = '/';
+      var u = M[sel.value] + rest.replace(/^\//, '');
+      var s = location.search.replace(/([?&])lang=[^&]*/, '').replace(/^[?&]/, '');
+      location.href = u + (s ? '?' + s : '') + location.hash;
     });
     host.appendChild(sel);
   }

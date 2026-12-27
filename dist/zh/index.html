@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh" dir="ltr" data-theme="sand" data-font="tajawal">
+<head>
+<script>/* لغة الصفحة من المسار — و?lang= بتحوّل للمسار الصح قبل الرسم */(function(){var P='zh';var M={'ar':'/','en':'/en/','fr':'/fr/','es':'/es/','de':'/de/','pt':'/pt/','ru':'/ru/','zh':'/zh/','hi':'/hi/','id':'/id/','tr':'/tr/','ur':'/ur/'};var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}if(q&&M[q]&&q!==P){var rest=location.pathname.replace(/^\/[a-z]{2}(\/|$)/,'/');if(!rest)rest='/';var u=M[q]+rest.replace(/^\//,'');var s=location.search.replace(/([?&])lang=[^&]*/,'').replace(/^[?&]/,'');location.replace(u+(s?'?'+s:'')+location.hash);return}document.documentElement.lang=P;document.documentElement.dir=(P==='ar'||P==='ur')?'rtl':'ltr'})();</script>
+<meta charset="utf-8"><link rel="canonical" href="https://sakina-7ur.pages.dev/zh/"><link rel="alternate" hreflang="ar" href="https://sakina-7ur.pages.dev/"><link rel="alternate" hreflang="en" href="https://sakina-7ur.pages.dev/en/"><link rel="alternate" hreflang="fr" href="https://sakina-7ur.pages.dev/fr/"><link rel="alternate" hreflang="es" href="https://sakina-7ur.pages.dev/es/"><link rel="alternate" hreflang="de" href="https://sakina-7ur.pages.dev/de/"><link rel="alternate" hreflang="pt" href="https://sakina-7ur.pages.dev/pt/"><link rel="alternate" hreflang="ru" href="https://sakina-7ur.pages.dev/ru/"><link rel="alternate" hreflang="zh" href="https://sakina-7ur.pages.dev/zh/"><link rel="alternate" hreflang="hi" href="https://sakina-7ur.pages.dev/hi/"><link rel="alternate" hreflang="id" href="https://sakina-7ur.pages.dev/id/"><link rel="alternate" hreflang="tr" href="https://sakina-7ur.pages.dev/tr/"><link rel="alternate" hreflang="ur" href="https://sakina-7ur.pages.dev/ur/"><link rel="alternate" hreflang="x-default" href="https://sakina-7ur.pages.dev/"><meta property="og:url" content="https://sakina-7ur.pages.dev/zh/"><meta property="og:locale" content="zh_CN">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sakina — 阿拉伯语商店设计演示：设计切换器与可用购物车，支付已关闭</title>
+<meta name="description" content="阿拉伯语商店设计演示：颜色与字体切换、一条给客户的预览链接，以及保存在访客设备上的购物车。商品和价格仅作展示，支付已关闭。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Cairo:wght@400;600;700&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css?v=4">
+<link rel="stylesheet" href="/css/console.css?v=5">
+<link rel="stylesheet" href="/restyle.css?v=7">
+<meta property="og:title" content="Sakina — 阿拉伯语商店设计演示：设计切换器与可用购物车，支付已关闭"><meta property="og:description" content="阿拉伯语商店设计演示：颜色与字体切换、一条给客户的预览链接，以及保存在访客设备上的购物车。商品和价格仅作展示，支付已关闭。"><meta property="og:type" content="website"><meta property="og:site_name" content="سكينة"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "سكينة", "url": "https://sakina-7ur.pages.dev/zh/", "inLanguage": "zh", "description": "نموذج تصميم متجر عربي: مبدّل ألوان وخطوط، رابط معاينة للعميل، وسلة بتتحفظ على جهاز الزائر. المنتجات والأسعار للعرض، والدفع مقفول.", "applicationCategory": "WebApplication", "operatingSystem": "Any"}</script>
+<link rel="stylesheet" href="/css/shop.css?v=1">
+<link rel="stylesheet" href="/brand/identity.css?v=21">
+<link rel="icon" href="/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="icon" href="/brand/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#C6A15B">
+<style id="typeScale">/* مقياس تايبوغرافي واحد: ٦ أحجام عناوين + ٣ للنص */
+html{font-size:16px}
+html body{font-size:15px !important;line-height:1.7}
+h1,h2,h3,h4,h5,h6{margin-block-start:0;line-height:1.25}
+h1{font-size:clamp(28px,2.4vw + 20px,52px) !important}
+h2{font-size:clamp(24px,1.9vw + 18px,40px) !important}
+h3{font-size:clamp(20px,1.3vw + 16px,30px) !important}
+h4{font-size:clamp(18px,0.9vw + 15px,24px) !important}
+h5{font-size:clamp(16px,0.5vw + 15px,20px) !important}
+h6{font-size:clamp(14.5px,0.3vw + 14px,17px) !important}
+.lead,.intro,.lede{font-size:clamp(15px,0.4vw + 14px,17px)}
+small,.note,.muted{font-size:13px}
+</style>
+</head>
+<body class="app">
+<div class="app-shell">
+  <aside class="side">
+    <a class="brand" href="/zh/"><i></i><span>Sakina<small>店铺设计演示 — 不收款</small></span></a>
+    <nav>
+      <a href="#products" aria-current="page">商品<span data-count="products">6</span></a>
+      <a href="#design">设计与预览<span></span></a>
+      <a href="#full">演示版与完整版<span></span></a>
+      <a href="#order">下单<span>购物车可用</span></a>
+      <a href="#contact">联系<span></span></a>
+    </nav>
+    <div class="sblock"><h3>概览</h3><div class="mini">
+      <div><span>商品</span><b data-count="products">6</b></div>
+      <div><span>配色</span><b>3</b></div>
+      <div><span>字体</span><b>3</b></div>
+    </div></div>
+    <p class="note">插画和商品属于演示。没有供应商照片或名称，页面上的付款已关闭（购物车在你的设备上运行）。</p>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="tbtitle"><img src="/brand/mark.svg" alt="" width="26" height="26" style="vertical-align:-6px;margin-inline-end:8px">Sakina — 礼品与家居小店 <em>设计演示</em></div>
+      <label class="searchbox"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6"/></svg>
+        <input id="q" type="search" placeholder="搜索商品" aria-label="搜索商品"></label>
+      
+    </header>
+    <div class="content">
+      <div class="h1row"><h1>阿拉伯语店铺界面，信息密集，设计由你选</h1>
+        <p class="sub">这里全部在浏览器里运行：切换颜色和字体，给客户一个预览链接，购物车保存在你的设备上。付款已关闭，没有真实订单。</p></div>
+
+      <div class="kpis">
+        <div class="kpi"><b data-count="products">6</b><span>件演示商品</span></div>
+        <div class="kpi"><b>3</b><span>配色</span></div>
+        <div class="kpi"><b>3</b><span>款阿拉伯字体</span></div>
+        <div class="kpi"><b>0</b><span>页面付款</span></div>
+        <div class="kpi"><b>1</b><span>给客户的预览链接</span></div>
+      </div>
+
+      <div class="panel" id="design">
+        <div class="panel-h">设计与预览 <span class="m">你的选择保存在浏览器里</span></div>
+        <div style="padding:14px"><div id="picker"></div></div>
+      </div>
+
+      <div class="panel" id="products">
+        <div class="panel-h">商品 <span class="m">示例价格 · 演示插画</span></div>
+        <div id="toolbar"></div>
+        <div id="grid"></div>
+      </div>
+
+      <div class="panel" id="recent" hidden></div>
+
+      <div id="why"></div>
+
+      <div class="panel" id="full">
+        <div class="panel-h">演示版有什么，完整版有什么</div>
+        <div class="tblwrap"><table class="dt" style="min-width:640px">
+          <colgroup><col style="width:22%"><col style="width:39%"><col style="width:39%"></colgroup>
+          <thead><tr><th>项目</th><th>演示版（本页）</th><th>完整版</th></tr></thead>
+          <tbody>
+            <tr><td class="nm">用途</td><td>把设计给客户看</td><td>真正在卖的店铺</td></tr>
+            <tr><td class="nm">下单</td><td>购物车可用，付款关闭</td><td>在店主那里登记的订单，带订单号</td></tr>
+            <tr><td class="nm">付款</td><td><span class="st none">没有</span></td><td>支付网关或转账到店主账户</td></tr>
+            <tr><td class="nm">商品</td><td>6 件商品与示例价格</td><td>店主的商品和价格</td></tr>
+            <tr><td class="nm">图片</td><td>为演示绘制的 SVG 插画</td><td>店主的照片或授权图片</td></tr>
+            <tr><td class="nm">配送与库存</td><td><span class="st none">不包含</span></td><td>配送与库存管理，以及库存确认</td></tr>
+            <tr><td class="nm">后台面板</td><td><span class="st none">没有</span></td><td>管理商品与订单</td></tr>
+          </tbody></table></div>
+      </div>
+
+      <div class="panel" id="order"><div class="panel-h">下单</div><div style="padding:14px"><p style="margin:0"><b>购物车可用。</b> 把任意商品加入购物车：购物车保存在你的设备上，回来还在。商品、价格和图片仅供展示，付款已关闭 — 不收款，也没有真实订单。</p><p style="margin:12px 0 0"><a href="/zh/cart.html" style="display:inline-block;background:#1f3b33;color:#fff;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:10px">打开购物车</a></p></div></div>
+
+      <div class="panel" id="contact">
+        <div class="panel-h">对这样的设计感兴趣？</div>
+        <div style="padding:14px">
+          <form id="inq" style="display:grid;gap:10px;max-width:640px">
+            <div class="s-two">
+              <label>你的名字<input name="name" required></label>
+              <label>联系方式（WhatsApp 或邮箱）<input name="contact" required></label>
+            </div>
+            <label>备注（可选）<textarea name="notes" rows="3" placeholder="你的业务类型，或对设计的备注"></textarea></label>
+            <button class="btn green" type="submit" style="justify-self:start">发送</button>
+            <p class="meta" style="font-size:12px;color:var(--muted);margin:0">普通联系表单。本页没有下单，也没有付款。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols"><div><b style="color:var(--green)">Sakina</b><div>店铺设计演示</div></div>
+    <div><a href="#contact">联系</a></div></div>
+    <p class="legal">本页是设计演示，展示阿拉伯语店铺可以长什么样。没有销售、没有付款、也不接购买订单。表单消息会保存并送到我们这里。价格是示例，插画为演示绘制，没有供应商照片或名称。</p>
+  </div>
+</footer>
+
+<script src="/js/data.js?v=2"></script>
+<script src="/sakina.js"></script>
+<script src="/js/app.js?v=7"></script>
+<script src="/js/sk-cat.js?v=8"></script>
+<script src="/js/lang.js?v=7"></script>
+<script src="/js/flags.js"></script>
+<script src="/js/shop.js?v=2"></script>
+
+
+<div style="margin-top:10px"><a href="https://qalabi.github.io/masar/account.html" style="color:inherit;font-weight:600">来自 Masar 站点群 — 你在所有站点的账号</a></div>
+<div id="masar-mail" style="max-width:1100px;margin:10px auto 26px;padding:0 16px"></div>
+<script src="https://qalabi.github.io/masar-mail.js?v=6" defer></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="sand" data-font="tajawal">
+<head>
+<script>/* لغة الصفحة من المسار — و?lang= بتحوّل للمسار الصح قبل الرسم */(function(){var P='en';var M={'ar':'/','en':'/en/','fr':'/fr/','es':'/es/','de':'/de/','pt':'/pt/','ru':'/ru/','zh':'/zh/','hi':'/hi/','id':'/id/','tr':'/tr/','ur':'/ur/'};var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}if(q&&M[q]&&q!==P){var rest=location.pathname.replace(/^\/[a-z]{2}(\/|$)/,'/');if(!rest)rest='/';var u=M[q]+rest.replace(/^\//,'');var s=location.search.replace(/([?&])lang=[^&]*/,'').replace(/^[?&]/,'');location.replace(u+(s?'?'+s:'')+location.hash);return}document.documentElement.lang=P;document.documentElement.dir=(P==='ar'||P==='ur')?'rtl':'ltr'})();</script>
+<meta charset="utf-8"><link rel="canonical" href="https://sakina-7ur.pages.dev/en/"><link rel="alternate" hreflang="ar" href="https://sakina-7ur.pages.dev/"><link rel="alternate" hreflang="en" href="https://sakina-7ur.pages.dev/en/"><link rel="alternate" hreflang="fr" href="https://sakina-7ur.pages.dev/fr/"><link rel="alternate" hreflang="es" href="https://sakina-7ur.pages.dev/es/"><link rel="alternate" hreflang="de" href="https://sakina-7ur.pages.dev/de/"><link rel="alternate" hreflang="pt" href="https://sakina-7ur.pages.dev/pt/"><link rel="alternate" hreflang="ru" href="https://sakina-7ur.pages.dev/ru/"><link rel="alternate" hreflang="zh" href="https://sakina-7ur.pages.dev/zh/"><link rel="alternate" hreflang="hi" href="https://sakina-7ur.pages.dev/hi/"><link rel="alternate" hreflang="id" href="https://sakina-7ur.pages.dev/id/"><link rel="alternate" hreflang="tr" href="https://sakina-7ur.pages.dev/tr/"><link rel="alternate" hreflang="ur" href="https://sakina-7ur.pages.dev/ur/"><link rel="alternate" hreflang="x-default" href="https://sakina-7ur.pages.dev/"><meta property="og:url" content="https://sakina-7ur.pages.dev/en/"><meta property="og:locale" content="en_US">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sakina — Arabic store design demo: design switcher and working cart, payment closed</title>
+<meta name="description" content="An Arabic store design demo: colour and font switcher, one preview link for the client, and a cart saved on the visitor's device. Products and prices are for display and payment is closed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Cairo:wght@400;600;700&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css?v=4">
+<link rel="stylesheet" href="/css/console.css?v=5">
+<link rel="stylesheet" href="/restyle.css?v=7">
+<meta property="og:title" content="Sakina — Arabic store design demo: design switcher and working cart, payment closed"><meta property="og:description" content="An Arabic store design demo: colour and font switcher, one preview link for the client, and a cart saved on the visitor's device. Products and prices are for display and payment is closed."><meta property="og:type" content="website"><meta property="og:site_name" content="سكينة"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "سكينة", "url": "https://sakina-7ur.pages.dev/en/", "inLanguage": "en", "description": "نموذج تصميم متجر عربي: مبدّل ألوان وخطوط، رابط معاينة للعميل، وسلة بتتحفظ على جهاز الزائر. المنتجات والأسعار للعرض، والدفع مقفول.", "applicationCategory": "WebApplication", "operatingSystem": "Any"}</script>
+<link rel="stylesheet" href="/css/shop.css?v=1">
+<link rel="stylesheet" href="/brand/identity.css?v=21">
+<link rel="icon" href="/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="icon" href="/brand/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#C6A15B">
+<style id="typeScale">/* مقياس تايبوغرافي واحد: ٦ أحجام عناوين + ٣ للنص */
+html{font-size:16px}
+html body{font-size:15px !important;line-height:1.7}
+h1,h2,h3,h4,h5,h6{margin-block-start:0;line-height:1.25}
+h1{font-size:clamp(28px,2.4vw + 20px,52px) !important}
+h2{font-size:clamp(24px,1.9vw + 18px,40px) !important}
+h3{font-size:clamp(20px,1.3vw + 16px,30px) !important}
+h4{font-size:clamp(18px,0.9vw + 15px,24px) !important}
+h5{font-size:clamp(16px,0.5vw + 15px,20px) !important}
+h6{font-size:clamp(14.5px,0.3vw + 14px,17px) !important}
+.lead,.intro,.lede{font-size:clamp(15px,0.4vw + 14px,17px)}
+small,.note,.muted{font-size:13px}
+</style>
+</head>
+<body class="app">
+<div class="app-shell">
+  <aside class="side">
+    <a class="brand" href="/en/"><i></i><span>Sakina<small>Store design demo — no payment</small></span></a>
+    <nav>
+      <a href="#products" aria-current="page">Products<span data-count="products">6</span></a>
+      <a href="#design">Design & preview<span></span></a>
+      <a href="#full">Demo vs full version<span></span></a>
+      <a href="#order">Ordering<span>cart works</span></a>
+      <a href="#contact">Contact<span></span></a>
+    </nav>
+    <div class="sblock"><h3>At a glance</h3><div class="mini">
+      <div><span>Products</span><b data-count="products">6</b></div>
+      <div><span>Colour palettes</span><b>3</b></div>
+      <div><span>Fonts</span><b>3</b></div>
+    </div></div>
+    <p class="note">The artwork and products belong to the demo. No supplier photos or names, and payment is closed on the page (the cart works on your device).</p>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="tbtitle"><img src="/brand/mark.svg" alt="" width="26" height="26" style="vertical-align:-6px;margin-inline-end:8px">Sakina — a gifts and home store <em>design demo</em></div>
+      <label class="searchbox"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6"/></svg>
+        <input id="q" type="search" placeholder="Search the products" aria-label="Search the products"></label>
+      
+    </header>
+    <div class="content">
+      <div class="h1row"><h1>An Arabic storefront, dense with detail, in a design you pick</h1>
+        <p class="sub">Everything here runs in the browser: switch colours and fonts, send the client one preview link, and fill a cart that is saved on your device. Payment is closed and nothing is a real order.</p></div>
+
+      <div class="kpis">
+        <div class="kpi"><b data-count="products">6</b><span>products in the demo</span></div>
+        <div class="kpi"><b>3</b><span>Colour palettes</span></div>
+        <div class="kpi"><b>3</b><span>Arabic fonts</span></div>
+        <div class="kpi"><b>0</b><span>payment on the page</span></div>
+        <div class="kpi"><b>1</b><span>client preview link</span></div>
+      </div>
+
+      <div class="panel" id="design">
+        <div class="panel-h">Design & preview <span class="m">your choice is saved in the browser</span></div>
+        <div style="padding:14px"><div id="picker"></div></div>
+      </div>
+
+      <div class="panel" id="products">
+        <div class="panel-h">Products <span class="m">illustrative prices · demo artwork</span></div>
+        <div id="toolbar"></div>
+        <div id="grid"></div>
+      </div>
+
+      <div class="panel" id="recent" hidden></div>
+
+      <div id="why"></div>
+
+      <div class="panel" id="full">
+        <div class="panel-h">What the demo has, and what the full version has</div>
+        <div class="tblwrap"><table class="dt" style="min-width:640px">
+          <colgroup><col style="width:22%"><col style="width:39%"><col style="width:39%"></colgroup>
+          <thead><tr><th>Item</th><th>The demo (this page)</th><th>The full version</th></tr></thead>
+          <tbody>
+            <tr><td class="nm">Purpose</td><td>Show the design to a client</td><td>A store that actually sells</td></tr>
+            <tr><td class="nm">Ordering</td><td>cart works, payment closed</td><td>An order recorded for the store owner, with an order number</td></tr>
+            <tr><td class="nm">Payment</td><td><span class="st none">None</span></td><td>A payment gateway or transfer to the store owner</td></tr>
+            <tr><td class="nm">Products</td><td>6 products with illustrative prices</td><td>The store owner products and prices</td></tr>
+            <tr><td class="nm">Images</td><td>SVG artwork drawn for the demo</td><td>The store owner photos, or licensed photos</td></tr>
+            <tr><td class="nm">Shipping and stock</td><td><span class="st none">not included</span></td><td>Shipping and stock handling, and availability checks</td></tr>
+            <tr><td class="nm">Control panel</td><td><span class="st none">None</span></td><td>Managing products and orders</td></tr>
+          </tbody></table></div>
+      </div>
+
+      <div class="panel" id="order"><div class="panel-h">Ordering</div><div style="padding:14px"><p style="margin:0"><b>The cart works.</b> Add any product to the cart; it is saved on your device and is there when you come back. Products, prices and images are for display, and payment is closed — no payment, no real order.</p><p style="margin:12px 0 0"><a href="/en/cart.html" style="display:inline-block;background:#1f3b33;color:#fff;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:10px">Open the cart</a></p></div></div>
+
+      <div class="panel" id="contact">
+        <div class="panel-h">Interested in a design like this?</div>
+        <div style="padding:14px">
+          <form id="inq" style="display:grid;gap:10px;max-width:640px">
+            <div class="s-two">
+              <label>Your name<input name="name" required></label>
+              <label>How to reach you (WhatsApp or email)<input name="contact" required></label>
+            </div>
+            <label>Notes (optional)<textarea name="notes" rows="3" placeholder="Your kind of business, or any note on the design"></textarea></label>
+            <button class="btn green" type="submit" style="justify-self:start">Send</button>
+            <p class="meta" style="font-size:12px;color:var(--muted);margin:0">A general contact form. No order and no payment on this page.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols"><div><b style="color:var(--green)">Sakina</b><div>Store design demo</div></div>
+    <div><a href="#contact">Contact</a></div></div>
+    <p class="legal">This page is a design demo showing what an Arabic store can look like. No selling, no payment, no purchase orders. Messages sent through the contact form are stored and reach us. Prices are illustrative, the artwork was drawn for the demo, and there are no supplier photos or names.</p>
+  </div>
+</footer>
+
+<script src="/js/data.js?v=2"></script>
+<script src="/sakina.js"></script>
+<script src="/js/app.js?v=7"></script>
+<script src="/js/sk-cat.js?v=8"></script>
+<script src="/js/lang.js?v=7"></script>
+<script src="/js/flags.js"></script>
+<script src="/js/shop.js?v=2"></script>
+
+
+<div style="margin-top:10px"><a href="https://qalabi.github.io/masar/account.html" style="color:inherit;font-weight:600">From the Masar group — your account across all its sites</a></div>
+<div id="masar-mail" style="max-width:1100px;margin:10px auto 26px;padding:0 16px"></div>
+<script src="https://qalabi.github.io/masar-mail.js?v=6" defer></script>
+</body>
+</html>
