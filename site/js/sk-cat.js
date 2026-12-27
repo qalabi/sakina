@@ -120,7 +120,12 @@ window.SK_CAT = {
    "الأرقام دي محسوبة من بيانات الصفحة نفسها، مش تقديرات.": "These numbers are counted from this page own data, not estimates.",
    "تركيبات تصميم": "design combinations",
    "بحث في المنتجات": "Search the products",
-   "الفورم ده جزء من النموذج، مفيش سيرفر بيستقبل رسايل هنا؛ محصلش إرسال وبياناتك لسه في الخانات.": "This form is part of the demo: no server receives messages here, so nothing was sent and your text stays in the fields."
+   "الفورم ده جزء من النموذج، مفيش سيرفر بيستقبل رسايل هنا؛ محصلش إرسال وبياناتك لسه في الخانات.": "This form is part of the demo: no server receives messages here, so nothing was sent and your text stays in the fields.",
+   "أضف": "Add",
+   "السلة": "Cart",
+   "صحراوي": "Sand",
+   "ليلي": "Night",
+   "وردي": "Rose"
   },
   fr: {
    "سكينة": "Sakina",
@@ -240,7 +245,12 @@ window.SK_CAT = {
    "الأرقام دي محسوبة من بيانات الصفحة نفسها، مش تقديرات.": "Ces chiffres sont comptés à partir des données de la page, pas estimés.",
    "تركيبات تصميم": "combinaisons de design",
    "بحث في المنتجات": "Rechercher dans les produits",
-   "الفورم ده جزء من النموذج، مفيش سيرفر بيستقبل رسايل هنا؛ محصلش إرسال وبياناتك لسه في الخانات.": "Ce formulaire fait partie de la démo : aucun serveur ne reçoit de message ici, rien n a été envoyé et votre texte reste dans les champs."
+   "الفورم ده جزء من النموذج، مفيش سيرفر بيستقبل رسايل هنا؛ محصلش إرسال وبياناتك لسه في الخانات.": "Ce formulaire fait partie de la démo : aucun serveur ne reçoit de message ici, rien n a été envoyé et votre texte reste dans les champs.",
+   "أضف": "Ajouter",
+   "السلة": "Panier",
+   "صحراوي": "Sable",
+   "ليلي": "Nuit",
+   "وردي": "Rose"
   },
   titles: {
    "سكينة — نموذج متجر عربي: مبدّل تصميم وسلة شغالة، والدفع مقفول": "Sakina — Arabic store design demo: pick a design, cart included, payment closed",
