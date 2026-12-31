@@ -64,7 +64,7 @@
         err.style.cssText = 'margin:0;color:#b3261e';
         form.appendChild(err);
       }
-      err.textContent = 'مقدرناش نبعت الرسالة دلوقتي. جرّب تاني بعد شوية.';
+      err.textContent = 'لم نتمكن من إرسال الرسالة الآن. جرّب مرة أخرى بعد قليل.';
     });
   }, true);
 })();

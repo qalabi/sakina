@@ -6,7 +6,7 @@
   var F = window.SAKINA_FLAGS || { paymentsLive: false, paypalClientId: '', baseCurrency: 'USD' };
   var EN = document.documentElement.lang === 'en';
   function T(ar, en) { return EN ? en : ar; }
-  /* data.js بيعرّف PRODUCTS كـ const — مش على window، فبنقراه من النطاق العام */
+  /* data.js بيعرّف PRODUCTS كـ const — ليس على window، فبنقراه من النطاق العام */
   function allProducts() {
     try { if (typeof PRODUCTS !== 'undefined' && Array.isArray(PRODUCTS)) return PRODUCTS; } catch (e) {}
     return window.PRODUCTS || [];
@@ -152,7 +152,7 @@
       '<input type="number" min="1" max="99" value="1" aria-label="' + T('الكمية', 'Quantity') + '">' +
       '<button type="button" data-step="1" aria-label="' + T('أكثر', 'More') + '">+</button></div>' +
       '<button type="button" class="sk-addbig" data-add="' + slug + '">' + T('أضف للسلة', 'Add to cart') + '</button>' +
-      '<p class="sk-demo">' + T('السلة جزء من نموذج التصميم — مش طلب حقيقي، ومفيش دفع.', 'The cart is part of the design demo — not a real order, and no payment.') + '</p>';
+      '<p class="sk-demo">' + T('السلة جزء من نموذج التصميم — ليست طلبًا حقيقيًا، ولا دفع.', 'The cart is part of the design demo — not a real order, and no payment.') + '</p>';
     var price = host.querySelector('.pp, .price, [data-price]');
     (price && price.parentNode ? price.parentNode : host).appendChild(box);
     var inp = box.querySelector('input');
@@ -204,12 +204,12 @@
     if (!F.paymentsLive) {
       box.innerHTML =
         '<div class="sk-closed"><b>' + T('الدفع مقفول', 'Payment is closed') + '</b>' +
-        '<p>' + T('سكينة نموذج تصميم دلوقتي: المنتجات والصور والأسعار كلها للعرض، ومفيش بيع ولا استلام فلوس. الدفع هيفتح لما يكون في منتج حقيقي بصور حقيقية وسعر حقيقي ومورد بيشحن قطعة واحدة.', 'Sakina is a design demo right now: the products, images and prices are for display, and there is no selling and no money collected. Payment opens when there is a real product with real photos, a real price, and a supplier that ships a single piece.') + '</p>' +
+        '<p>' + T('سكينة نموذج تصميم الآن: المنتجات والصور والأسعار كلها للعرض، ولا بيع ولا استلام أموال. الدفع هيفتح لما يكون في منتج حقيقي بصور حقيقية وسعر حقيقي ومورد بيشحن قطعة واحدة.', 'Sakina is a design demo right now: the products, images and prices are for display, and there is no selling and no money collected. Payment opens when there is a real product with real photos, a real price, and a supplier that ships a single piece.') + '</p>' +
         '<p class="sk-note">' + T('لو حابب تعرف لما يفتح: ', 'Want to know when it opens? ') + '<a href="index.html#contact">' + T('كلّمنا', 'Contact us') + '</a></p></div>';
       return;
     }
     if (!F.paypalClientId) {
-      box.innerHTML = '<div class="sk-closed"><b>' + T('الدفع مش مظبوط بعد', 'Payment is not configured yet') + '</b><p>' + T('العلم مفتوح بس مفيش Client ID.', 'The flag is on but no Client ID is set.') + '</p></div>';
+      box.innerHTML = '<div class="sk-closed"><b>' + T('الدفع غير مُهيّأ بعد', 'Payment is not configured yet') + '</b><p>' + T('العلم مفتوح لكن لا يوجد Client ID.', 'The flag is on but no Client ID is set.') + '</p></div>';
       return;
     }
     box.innerHTML = '<div id="paypal-buttons"></div><p class="sk-note">' + T('الدفع بالدولار الأمريكي.', 'Charged in US dollars.') + '</p>';

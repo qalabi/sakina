@@ -1,4 +1,4 @@
-/* سكينة — نموذج تصميم متجر. المنتجات والأسعار للعرض، والسلة شغالة على جهاز الزائر، والدفع مقفول.
+/* سكينة — نموذج تصميم متجر. المنتجات والأسعار للعرض، والسلة تعمل على جهاز الزائر، والدفع مقفول.
    التصميم (ثيم + خط) بيتحفظ في المتصفح، وبيتنقل برابط معاينة ?theme=..&font=..
    رابط العرض للعميل بيزود view=client فيخفي لوحة التحكم. */
 const $ = s => document.querySelector(s);
@@ -20,13 +20,13 @@ const T = {
   openPreview: EN ? 'Open the preview' : 'افتح المعاينة',
   hint: EN
     ? 'The link carries the colours and font you picked, so you can send it to the client as it is.'
-    : 'الرابط بيحمل التصميم والخط اللي اخترتهم، فتقدر تبعته للعميل يشوفه من غير ما يظبط أي حاجة.',
+    : 'الرابط بيحمل التصميم والخط اللي اخترتهم، فتستطيع إرساله للعميل يشوفه من غير ما يظبط أي حاجة.',
   previewUrl: EN ? 'Preview link' : 'رابط المعاينة',
   priceNote: EN ? 'estimated price' : 'سعر تقديري',
   recTitle: EN ? 'Recently viewed' : 'شوهد مؤخرًا',
-  recHint: EN ? 'Saved on your device only.' : 'محفوظ على جهازك بس.',
+  recHint: EN ? 'Saved on your device only.' : 'محفوظ على جهازك فقط.',
   soon: EN ? 'Payment closed' : 'الدفع مقفول',
-  none: EN ? 'No product matches that word in the demo. Try another.' : 'مفيش منتج بالاسم ده في النموذج. جرّب كلمة تانية.',
+  none: EN ? 'No product matches that word in the demo. Try another.' : 'لا منتج بهذا الاسم في النموذج. جرّب كلمة أخرى.',
   productNote: EN ? 'illustrative price in the demo' : 'سعر توضيحي في النموذج',
   soonNote: EN
     ? 'Payment is closed. The cart works and is saved on your device, and no real order is sent.'
@@ -34,11 +34,11 @@ const T = {
   soonNote2: EN ? '' : ' المنتجات والأسعار للعرض.',
   drawings: EN
     ? 'The artwork was drawn for this demo. No supplier photos or supplier names on the page.'
-    : 'الرسومات اتعملت للنموذج، مفيش صور موردين ولا أسماء موردين في الصفحة.',
+    : 'الرسومات أُعدت للنموذج، ولا صور موردين ولا أسماء موردين في الصفحة.',
   productTitle: EN ? 'Demo design' : 'نموذج تصميم',
   clientBar: EN
     ? 'This is a design preview for a client: the products and prices are illustrative, the cart works on the visitor device, and payment is closed.'
-    : 'ده عرض تصميم للعميل: المنتجات والأسعار توضيحية، والسلة شغالة على جهاز الزائر، والدفع مقفول.',
+    : 'ده عرض تصميم للعميل: المنتجات والأسعار توضيحية، والسلة تعمل على جهاز الزائر، والدفع مقفول.',
   dashboard: EN ? 'Control panel' : 'لوحة التحكم',
   catAll: EN ? 'All' : 'الكل',
   catDevices: EN ? 'Devices' : 'أجهزة',
@@ -54,23 +54,23 @@ const T = {
   saved: EN ? 'Saved' : 'المفضلة',
   save: EN ? 'Add to the view' : 'أضف للعرض',
   savedOn: EN ? 'In the view ✓' : 'مضاف للعرض ✓',
-  noneSaved: EN ? 'No saved products yet. Tap Save on any product.' : 'مفيش منتج محفوظ لسه. دوس «احفظ» على أي منتج.',
+  noneSaved: EN ? 'No saved products yet. Tap Save on any product.' : 'لا منتج محفوظ بعد. اضغط «احفظ» على أي منتج.',
   similar: EN ? 'Similar products' : 'منتجات مشابهة',
   faq: EN ? 'Common questions' : 'أسئلة شائعة',
   q1: EN ? 'Can I order?' : 'هل الطلب مفتوح؟',
-  a1: EN ? 'Not a real order: the cart works and is saved on your device, but payment is closed and nothing is sent to the store owner.' : 'لأ، مفيش طلب حقيقي: السلة شغالة وبتتحفظ على جهازك، بس الدفع مقفول ومفيش أي حاجة بتتبعت لصاحب المتجر.',
+  a1: EN ? 'Not a real order: the cart works and is saved on your device, but payment is closed and nothing is sent to the store owner.' : 'لا، لا طلب حقيقي: السلة تعمل وتُحفظ على جهازك، لكن الدفع مقفول ولا شيء يُرسل إلى صاحب المتجر.',
   q2: EN ? 'Is there any payment on the page?' : 'هل في دفع على الصفحة؟',
   a2: EN ? 'There is no payment: no gateway and no card field anywhere. The cart is a demo cart that lives on your device.' : 'مفيش دفع خالص: مفيش بوابة دفع ولا أي حقل لبيانات بطاقة. السلة سلة نموذج على جهازك.',
   q3: EN ? 'Are the prices real?' : 'هل الأسعار حقيقية؟',
   a3: EN ? 'The prices are illustrative for the demo only; they change once the store owner catalogue goes in.' : 'الأسعار توضيحية للعرض بس، وبتتغير لما يتحط كتالوج صاحب المتجر.',
   q4: EN ? 'Are the images from suppliers?' : 'هل الصور لموردين؟',
   a4: EN ? 'No. Every drawing is an SVG made for the demo, and there are no supplier names on the page.' : 'لأ. كل الرسومات SVG اتعملت للنموذج، ومفيش أسماء موردين في الصفحة.',
-  whyTitle: EN ? 'What makes this demo different?' : 'إيه اللي بيميّز النموذج ده؟',
+  whyTitle: EN ? 'What makes this demo different?' : 'ما الذي يميّز هذا النموذج؟',
   whyBody: EN ? 'The design changes without touching code: 3 colour palettes x 3 Arabic fonts = 9 combinations, and the choice travels to the client in one link.' : 'التصميم بيتغيّر من غير ما تلمس كود: 3 لوحات ألوان × 3 خطوط عربية = 9 تركيبات، والاختيار بيتبعت للعميل في رابط واحد.',
-  whyNote: EN ? 'These numbers are counted from this page own data, not estimates.' : 'الأرقام دي محسوبة من بيانات الصفحة نفسها، مش تقديرات.',
+  whyNote: EN ? 'These numbers are counted from this page own data, not estimates.' : 'هذه الأرقام محسوبة من بيانات الصفحة نفسها، وليست تقديرات.',
   combos: EN ? 'design combinations' : 'تركيبات تصميم',
   searchLabel: EN ? 'Search the products' : 'بحث في المنتجات',
-  demoForm: EN ? 'This form is part of the demo: no server receives messages here, so nothing was sent and your text stays in the fields.' : 'الفورم ده جزء من النموذج، مفيش سيرفر بيستقبل رسايل هنا؛ محصلش إرسال وبياناتك لسه في الخانات.',
+  demoForm: EN ? 'This form is part of the demo: no server receives messages here, so nothing was sent and your text stays in the fields.' : 'هذا النموذج جزء من العرض، ولا يوجد خادم يستقبل رسائل هنا؛ لم يُرسل شيء وبياناتك ما زالت في الخانات.',
 };
 
 /* ---------- design state ---------- */
@@ -210,7 +210,7 @@ function readSaved(){ if (CLIENT && PICKS.length) return PICKS.slice(); try { re
 function writeSaved(x){ try { localStorage.setItem('sk-saved', JSON.stringify(x)); } catch(e){} }
 function isSaved(slug){ return readSaved().indexOf(slug) !== -1; }
 
-/* شوهد مؤخرًا — زي سلة وShopify: آخر المنتجات اللي الزائر فتحها، على جهازه بس */
+/* شوهد مؤخرًا — على غرار سلة وShopify: آخر المنتجات اللي الزائر فتحها، على جهازه بس */
 function readRecent(){ try { var a = JSON.parse(localStorage.getItem('sk-recent') || '[]'); return Array.isArray(a) ? a : []; } catch(e){ return []; } }
 function pushRecent(slug){
   if (!slug) return;
@@ -293,7 +293,7 @@ function renderProductSeo(p){
     const s = document.createElement('script');
     s.type = 'application/ld+json';
     s.id = 'sk-ld';
-    /* بدون offers: الصفحة مش للبيع، فمفيش سعر معروض في البيانات المنظمة */
+    /* بدون offers: الصفحة مش للبيع، فلا سعر معروض في البيانات المنظمة */
     s.textContent = JSON.stringify({ '@context':'https://schema.org', '@type':'Product', name: EN ? p.nameEn : p.name, description: EN && p.descEn ? p.descEn : p.desc, image: base + p.img, brand: { '@type':'Brand', name:'Sakina' } });
     document.head.appendChild(s);
   }
@@ -352,7 +352,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const note = document.createElement('p');
       note.className = 'picks-note';
       note.style.cssText = 'margin:0 0 12px;font-size:13px;color:var(--muted)';
-      note.textContent = EN ? 'These are the pieces picked for you (' + PICKS.length + ').' : 'دي القطع اللي اختارها لك (' + PICKS.length + ').';
+      note.textContent = EN ? 'These are the pieces picked for you (' + PICKS.length + ').' : 'هذه القطع المختارة لك (' + PICKS.length + ').';
       g.parentNode.insertBefore(note, g);
     }
     renderToolbar(); renderGrid();
