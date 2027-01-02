@@ -159,7 +159,8 @@
   "تم الدفع": "Payment complete",
   "رقم العملية:": "Order: ",
   "الدفع ما تمش — جرّب تاني.": "Payment did not go through — try again.",
-  "اتضافت": "Added"
+  "اتضافت": "Added",
+  "من مجموعة مسار — أدوات ومحتوى عربي": "from the Masar group — Arabic tools and content"
  },
  "fr": {
   "سكينة": "Sakina",
@@ -321,7 +322,8 @@
   "تم الدفع": "Paiement effectué",
   "رقم العملية:": "Commande : ",
   "الدفع ما تمش — جرّب تاني.": "Le paiement n a pas abouti — réessayez.",
-  "اتضافت": "Ajouté"
+  "اتضافت": "Ajouté",
+  "من مجموعة مسار — أدوات ومحتوى عربي": "du groupe Masar — outils et contenus en arabe"
  },
  "titles": {
   "سكينة — نموذج متجر عربي: مبدّل تصميم وسلة شغالة، والدفع مقفول": "Sakina — Arabic store design demo: pick a design, cart included, payment closed",
@@ -487,7 +489,8 @@
   "تم الدفع": "Pago completado",
   "رقم العملية:": "Pedido: ",
   "الدفع ما تمش — جرّب تاني.": "El pago no se completó — inténtalo otra vez.",
-  "اتضافت": "Añadido"
+  "اتضافت": "Añadido",
+  "من مجموعة مسار — أدوات ومحتوى عربي": "del grupo Masar — herramientas y contenido en árabe"
  },
  "de": {
   "سكينة": "Sakina",
@@ -649,7 +652,8 @@
   "تم الدفع": "Zahlung abgeschlossen",
   "رقم العملية:": "Bestellung: ",
   "الدفع ما تمش — جرّب تاني.": "Die Zahlung ging nicht durch — versuch es noch einmal.",
-  "اتضافت": "Hinzugefügt"
+  "اتضافت": "Hinzugefügt",
+  "من مجموعة مسار — أدوات ومحتوى عربي": "aus der Masar-Gruppe — arabische Werkzeuge und Inhalte"
  },
  "pt": {
   "سكينة": "Sakina",
@@ -811,7 +815,8 @@
   "تم الدفع": "Pagamento concluído",
   "رقم العملية:": "Encomenda: ",
   "الدفع ما تمش — جرّب تاني.": "O pagamento não passou — tenta outra vez.",
-  "اتضافت": "Adicionado"
+  "اتضافت": "Adicionado",
+  "من مجموعة مسار — أدوات ومحتوى عربي": "do grupo Masar — ferramentas e conteúdo em árabe"
  },
  "ru": {
   "سكينة": "Sakina",
@@ -973,7 +978,8 @@
   "تم الدفع": "Оплата прошла",
   "رقم العملية:": "Заказ: ",
   "الدفع ما تمش — جرّب تاني.": "Оплата не прошла — попробуйте ещё раз.",
-  "اتضافت": "Добавлено"
+  "اتضافت": "Добавлено",
+  "من مجموعة مسار — أدوات ومحتوى عربي": "из группы Masar — арабские инструменты и материалы"
  },
  "zh": {
   "سكينة": "Sakina",
@@ -1135,7 +1141,8 @@
   "تم الدفع": "付款完成",
   "رقم العملية:": "订单：",
   "الدفع ما تمش — جرّب تاني.": "付款没成功 — 再试一次。",
-  "اتضافت": "已加入"
+  "اتضافت": "已加入",
+  "من مجموعة مسار — أدوات ومحتوى عربي": "来自 Masar 集团 — 阿拉伯语工具与内容"
  },
  "hi": {
   "سكينة": "Sakina",
@@ -1297,7 +1304,8 @@
   "تم الدفع": "भुगतान पूरा",
   "رقم العملية:": "ऑर्डर: ",
   "الدفع ما تمش — جرّب تاني.": "भुगतान नहीं हुआ — फिर कोशिश करें।",
-  "اتضافت": "जोड़ा गया"
+  "اتضافت": "जोड़ा गया",
+  "من مجموعة مسار — أدوات ومحتوى عربي": "Masar समूह से — अरबी उपकरण और सामग्री"
  },
  "id": {
   "سكينة": "Sakina",
@@ -1459,7 +1467,8 @@
   "تم الدفع": "Pembayaran selesai",
   "رقم العملية:": "Pesanan: ",
   "الدفع ما تمش — جرّب تاني.": "Pembayaran tidak berhasil — coba lagi.",
-  "اتضافت": "Ditambahkan"
+  "اتضافت": "Ditambahkan",
+  "من مجموعة مسار — أدوات ومحتوى عربي": "dari grup Masar — alat dan konten Arab"
  },
  "tr": {
   "سكينة": "Sakina",
@@ -1621,7 +1630,8 @@
   "تم الدفع": "Ödeme tamam",
   "رقم العملية:": "Sipariş: ",
   "الدفع ما تمش — جرّب تاني.": "Ödeme olmadı — tekrar deneyin.",
-  "اتضافت": "Eklendi"
+  "اتضافت": "Eklendi",
+  "من مجموعة مسار — أدوات ومحتوى عربي": "Masar grubundan — Arapça araçlar ve içerik"
  },
  "ur": {
   "سكينة": "Sakina",
@@ -1783,6 +1793,7 @@
   "تم الدفع": "ادائیگی مکمل",
   "رقم العملية:": "آرڈر: ",
   "الدفع ما تمش — جرّب تاني.": "ادائیگی نہیں ہوئی — دوبارہ کوشش کریں۔",
-  "اتضافت": "شامل ہو گیا"
+  "اتضافت": "شامل ہو گیا",
+  "من مجموعة مسار — أدوات ومحتوى عربي": "مسار گروپ سے — عربی اوزار اور مواد"
  }
 }
