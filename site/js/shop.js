@@ -1,6 +1,6 @@
 /* سكينة — السلة والدفع (نموذج تصميم).
    السلة بتتحفظ في المتصفح، والأسعار دولار، والتحويل لعملة الزائر للعرض بس.
-   الدفع مقفول ورا SAKINA_FLAGS.paymentsLive. */
+   الدفع مغلق ورا SAKINA_FLAGS.paymentsLive. */
 (function () {
   'use strict';
   var F = window.SAKINA_FLAGS || { paymentsLive: false, paypalClientId: '', baseCurrency: 'USD' };
@@ -203,7 +203,7 @@
     if (!box) return;
     if (!F.paymentsLive) {
       box.innerHTML =
-        '<div class="sk-closed"><b>' + T('الدفع مقفول', 'Payment is closed') + '</b>' +
+        '<div class="sk-closed"><b>' + T('الدفع مغلق', 'Payment is closed') + '</b>' +
         '<p>' + T('سكينة نموذج تصميم الآن: المنتجات والصور والأسعار كلها للعرض، ولا بيع ولا استلام أموال. الدفع هيفتح لما يكون في منتج حقيقي بصور حقيقية وسعر حقيقي ومورد بيشحن قطعة واحدة.', 'Sakina is a design demo right now: the products, images and prices are for display, and there is no selling and no money collected. Payment opens when there is a real product with real photos, a real price, and a supplier that ships a single piece.') + '</p>' +
         '<p class="sk-note">' + T('لو حابب تعرف لما يفتح: ', 'Want to know when it opens? ') + '<a href="index.html#contact">' + T('كلّمنا', 'Contact us') + '</a></p></div>';
       return;

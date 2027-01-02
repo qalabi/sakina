@@ -1,4 +1,4 @@
-/* سكينة — نموذج تصميم متجر. المنتجات والأسعار للعرض، والسلة تعمل على جهاز الزائر، والدفع مقفول.
+/* سكينة — نموذج تصميم متجر. المنتجات والأسعار للعرض، والسلة تعمل على جهاز الزائر، والدفع مغلق.
    التصميم (ثيم + خط) بيتحفظ في المتصفح، وبيتنقل برابط معاينة ?theme=..&font=..
    رابط العرض للعميل بيزود view=client فيخفي لوحة التحكم. */
 const $ = s => document.querySelector(s);
@@ -20,17 +20,17 @@ const T = {
   openPreview: EN ? 'Open the preview' : 'افتح المعاينة',
   hint: EN
     ? 'The link carries the colours and font you picked, so you can send it to the client as it is.'
-    : 'الرابط بيحمل التصميم والخط اللي اخترتهم، فتستطيع إرساله للعميل يشوفه من غير ما يظبط أي حاجة.',
+    : 'الرابط يحمل التصميم والخط اللذين اخترتموهما، فتستطيع إرساله للعميل يشوفه من غير ما يظبط أي حاجة.',
   previewUrl: EN ? 'Preview link' : 'رابط المعاينة',
   priceNote: EN ? 'estimated price' : 'سعر تقديري',
   recTitle: EN ? 'Recently viewed' : 'شوهد مؤخرًا',
   recHint: EN ? 'Saved on your device only.' : 'محفوظ على جهازك فقط.',
-  soon: EN ? 'Payment closed' : 'الدفع مقفول',
+  soon: EN ? 'Payment closed' : 'الدفع مغلق',
   none: EN ? 'No product matches that word in the demo. Try another.' : 'لا منتج بهذا الاسم في النموذج. جرّب كلمة أخرى.',
   productNote: EN ? 'illustrative price in the demo' : 'سعر توضيحي في النموذج',
   soonNote: EN
     ? 'Payment is closed. The cart works and is saved on your device, and no real order is sent.'
-    : 'الدفع مقفول. السلة تعمل وبتتحفظ على جهازك، ومفيش طلب حقيقي.',
+    : 'الدفع مغلق. السلة تعمل وبتتحفظ على جهازك، ومفيش طلب حقيقي.',
   soonNote2: EN ? '' : ' المنتجات والأسعار للعرض.',
   drawings: EN
     ? 'The artwork was drawn for this demo. No supplier photos or supplier names on the page.'
@@ -38,7 +38,7 @@ const T = {
   productTitle: EN ? 'Demo design' : 'نموذج تصميم',
   clientBar: EN
     ? 'This is a design preview for a client: the products and prices are illustrative, the cart works on the visitor device, and payment is closed.'
-    : 'ده عرض تصميم للعميل: المنتجات والأسعار توضيحية، والسلة تعمل على جهاز الزائر، والدفع مقفول.',
+    : 'ده عرض تصميم للعميل: المنتجات والأسعار توضيحية، والسلة تعمل على جهاز الزائر، والدفع مغلق.',
   dashboard: EN ? 'Control panel' : 'لوحة التحكم',
   catAll: EN ? 'All' : 'الكل',
   catDevices: EN ? 'Devices' : 'أجهزة',
@@ -58,7 +58,7 @@ const T = {
   similar: EN ? 'Similar products' : 'منتجات مشابهة',
   faq: EN ? 'Common questions' : 'أسئلة شائعة',
   q1: EN ? 'Can I order?' : 'هل الطلب مفتوح؟',
-  a1: EN ? 'Not a real order: the cart works and is saved on your device, but payment is closed and nothing is sent to the store owner.' : 'لا، لا طلب حقيقي: السلة تعمل وتُحفظ على جهازك، لكن الدفع مقفول ولا شيء يُرسل إلى صاحب المتجر.',
+  a1: EN ? 'Not a real order: the cart works and is saved on your device, but payment is closed and nothing is sent to the store owner.' : 'لا، لا طلب حقيقي: السلة تعمل وتُحفظ على جهازك، لكن الدفع مغلق ولا شيء يُرسل إلى صاحب المتجر.',
   q2: EN ? 'Is there any payment on the page?' : 'هل في دفع على الصفحة؟',
   a2: EN ? 'There is no payment: no gateway and no card field anywhere. The cart is a demo cart that lives on your device.' : 'مفيش دفع خالص: مفيش بوابة دفع ولا أي حقل لبيانات بطاقة. السلة سلة نموذج على جهازك.',
   q3: EN ? 'Are the prices real?' : 'هل الأسعار حقيقية؟',
