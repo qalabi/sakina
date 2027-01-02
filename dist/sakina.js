@@ -52,7 +52,7 @@
       body: JSON.stringify(row)
     }).then(function (r) {
       if (!r.ok) throw new Error('db ' + r.status);
-      done(form, 'وصلتنا رسالتك، وهنرد عليك على وسيلة التواصل اللي كتبتها.', 'رقم رسالتك: ' + code);
+      done(form, 'وصلتنا رسالتك، وسنرد عليك على وسيلة التواصل التي كتبتها.', 'رقم رسالتك: ' + code);
 
     }).catch(function () {
       busy = false;

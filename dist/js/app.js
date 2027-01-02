@@ -30,7 +30,7 @@ const T = {
   productNote: EN ? 'illustrative price in the demo' : 'سعر توضيحي في النموذج',
   soonNote: EN
     ? 'Payment is closed. The cart works and is saved on your device, and no real order is sent.'
-    : 'الدفع مقفول. السلة شغالة وبتتحفظ على جهازك، ومفيش طلب حقيقي.',
+    : 'الدفع مقفول. السلة تعمل وبتتحفظ على جهازك، ومفيش طلب حقيقي.',
   soonNote2: EN ? '' : ' المنتجات والأسعار للعرض.',
   drawings: EN
     ? 'The artwork was drawn for this demo. No supplier photos or supplier names on the page.'
