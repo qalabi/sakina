@@ -20,7 +20,7 @@ const T = {
   openPreview: EN ? 'Open the preview' : 'افتح المعاينة',
   hint: EN
     ? 'The link carries the colours and font you picked, so you can send it to the client as it is.'
-    : 'الرابط يحمل التصميم والخط اللذين اخترتموهما، فتستطيع إرساله للعميل يشوفه من غير ما يظبط أي حاجة.',
+    : 'الرابط يحمل التصميم والخط اللذين اخترتموهما، فتستطيع إرساله إلى العميل ليراه من دون أن يضبط أي شيء.',
   previewUrl: EN ? 'Preview link' : 'رابط المعاينة',
   priceNote: EN ? 'estimated price' : 'سعر تقديري',
   recTitle: EN ? 'Recently viewed' : 'شوهد مؤخرًا',
@@ -60,7 +60,7 @@ const T = {
   q1: EN ? 'Can I order?' : 'هل الطلب مفتوح؟',
   a1: EN ? 'Not a real order: the cart works and is saved on your device, but payment is closed and nothing is sent to the store owner.' : 'لا، لا طلب حقيقي: السلة تعمل وتُحفظ على جهازك، لكن الدفع مغلق ولا شيء يُرسل إلى صاحب المتجر.',
   q2: EN ? 'Is there any payment on the page?' : 'هل في دفع على الصفحة؟',
-  a2: EN ? 'There is no payment: no gateway and no card field anywhere. The cart is a demo cart that lives on your device.' : 'مفيش دفع خالص: مفيش بوابة دفع ولا أي حقل لبيانات بطاقة. السلة سلة نموذج على جهازك.',
+  a2: EN ? 'There is no payment: no gateway and no card field anywhere. The cart is a demo cart that lives on your device.' : 'لا دفع إطلاقًا: لا بوابة دفع ولا أي حقل لبيانات بطاقة. والسلة سلة نموذج على جهازك.',
   q3: EN ? 'Are the prices real?' : 'هل الأسعار حقيقية؟',
   a3: EN ? 'The prices are illustrative for the demo only; they change once the store owner catalogue goes in.' : 'الأسعار توضيحية للعرض بس، وبتتغير لما يتحط كتالوج صاحب المتجر.',
   q4: EN ? 'Are the images from suppliers?' : 'هل الصور لموردين؟',

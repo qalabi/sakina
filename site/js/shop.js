@@ -251,7 +251,7 @@
         },
         onError: function () {
           var n = document.getElementById('pay-note');
-          if (n) n.textContent = T('الدفع ما تمش — جرّب تاني.', 'Payment did not go through — try again.');
+          if (n) n.textContent = T('لم يتم الدفع — جرّب مرة أخرى.', 'Payment did not go through — try again.');
         }
       }).render('#paypal-buttons');
     };
